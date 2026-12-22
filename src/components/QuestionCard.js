@@ -11,6 +11,8 @@ import {
 import { getDifficultyLabel } from '../utils/quizData';
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'];
+const NEG_HEADER_RE =
+  /không\s+phải|không\s+thuộc|không\s+đúng|ngoại\s+trừ|chưa\s+đúng|không\s+có\s+trong|sai\s+khi|không\s+bao\s+gồm|không\s+phù\s+hợp|không\s+là\b|không\s+thể\s+hiện|không\s+thông\s+qua|không\s+được\s+(tổ\s+chức|đề\s+cập|sử\s+dụng)|không\s+góp\s+phần|không\s+thể\s+là|nên\s+tránh|diễn\s+đạt\s+sai/i;
 
 export default function QuestionCard({
   question,
@@ -23,6 +25,8 @@ export default function QuestionCard({
   showSource = true,
 }) {
   const [showExp, setShowExp] = useState(false);
+
+  const isNegQuestion = NEG_HEADER_RE.test(question.question || '');
 
   const isRevealed = mode === 'practice' ? Boolean(selectedOption) : submitted;
   const isCorrect = selectedOption === question.answer;
@@ -150,14 +154,20 @@ export default function QuestionCard({
         <div className="gdh-exp-box">
           <div className="gdh-exp-block">
             <div className="gdh-exp-label ok">
-              <CheckCircle2 size={14} /> Vì sao đáp án {question.answer} đúng
+              <CheckCircle2 size={14} />{' '}
+              {isNegQuestion
+                ? `Vì sao chọn đáp án ${question.answer} (ý SAI / ngoại lệ đề hỏi)`
+                : `Vì sao đáp án ${question.answer} đúng`}
             </div>
             <p>{question.explanation.whyCorrect}</p>
           </div>
           {question.explanation.whyWrong && (
             <div className="gdh-exp-block">
               <div className="gdh-exp-label no">
-                <AlertCircle size={14} /> Vì sao các phương án còn lại sai
+                <AlertCircle size={14} />{' '}
+                {isNegQuestion
+                  ? 'Đối chiếu 3 phương án còn lại (lý do bị loại)'
+                  : 'Vì sao các phương án còn lại sai'}
               </div>
               <p>{question.explanation.whyWrong}</p>
             </div>
