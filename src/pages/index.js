@@ -28,9 +28,12 @@ export default function Home() {
               Cổng luyện thi trắc nghiệm <span>Giáo dục học</span>
             </h1>
             <p className="gdh-hero-desc">
-              Toàn bộ câu hỏi được trích xuất nguyên bản từ các bộ tài liệu và đề thi trong thư
-              mục học phần của bạn. Hình thức trắc nghiệm một đáp án (A, B, C, D), kèm tùy chọn
-              mở lời giải thích vì sao đáp án đúng và các phương án khác sai.
+              Gồm <strong>{QUIZ_META.totalOriginalQuestions || 758} câu hỏi gốc</strong> trích từ
+              các bộ tài liệu trong thư mục học phần và{' '}
+              <strong>+{QUIZ_META.totalAuthoredHardQuestions || 60} câu Khá – Khó – Rất khó</strong>{' '}
+              (tình huống sư phạm, con số, bẫy luật) soạn bám sát <em>gdh tai lieu 2026 1.pdf</em>{' '}
+              và giáo trình HCMUE 2026. Tất cả đều là trắc nghiệm 1 đáp án (A, B, C, D) kèm lời
+              giải thích đúng/sai có thể bật/tắt.
             </p>
             <div className="gdh-hero-actions">
               <Link className="gdh-btn gdh-btn-primary" to="/de-thi-that">
@@ -49,7 +52,10 @@ export default function Home() {
             <div className="gdh-stats-grid">
               <div className="gdh-stat-tile">
                 <div className="gdh-stat-value">{QUIZ_META.totalUniqueQuestions}</div>
-                <div className="gdh-stat-label">Câu hỏi gốc (đã lọc trùng)</div>
+                <div className="gdh-stat-label">
+                  Tổng câu hỏi ({QUIZ_META.totalOriginalQuestions || 758} gốc +{' '}
+                  {QUIZ_META.totalAuthoredHardQuestions || 60} nâng cao)
+                </div>
               </div>
               <div className="gdh-stat-tile">
                 <div className="gdh-stat-value">{QUIZ_META.totalRealExams}</div>
@@ -139,8 +145,10 @@ export default function Home() {
             <div className="gdh-section-eyebrow">Thống kê ngân hàng câu hỏi</div>
             <h2 className="gdh-section-title">Phân bố theo chương và 5 mức độ</h2>
             <p className="gdh-section-sub">
-              Số liệu thực tế sau khi lọc bỏ câu hỏi trùng lặp và câu hỏi không đúng định dạng 4
-              phương án A, B, C, D.
+              Gồm <strong>{QUIZ_META.totalOriginalQuestions || 758} câu gốc</strong> đã lọc trùng
+              và <strong>{QUIZ_META.totalAuthoredHardQuestions || 60} câu Khá – Khó – Rất khó</strong>{' '}
+              (tình huống, con số, bẫy luật) soạn thêm bám sát <em>gdh tai lieu 2026 1.pdf</em> &amp;
+              giáo trình HCMUE 2026.
             </p>
           </div>
 
