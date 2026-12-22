@@ -2,7 +2,7 @@
   "courseName": "Giáo dục học",
   "courseCode": "EDUC2802",
   "credits": 4,
-  "totalUniqueQuestions": 766,
+  "totalUniqueQuestions": 758,
   "totalRealExams": 9,
   "totalRealExamQuestions": 462,
   "chapters": [
@@ -12,12 +12,12 @@
       "title": "Nhập môn nghề giáo",
       "shortTitle": "Nhập môn nghề giáo",
       "summary": "Hoạt động sư phạm và nhân cách người giáo viên phổ thông: vai trò, đặc điểm lao động sư phạm, tiêu chuẩn, nhiệm vụ, quyền hạn (Luật GD 2019, TT 20/2018) và phát triển nghề nghiệp.",
-      "total": 113,
+      "total": 108,
       "byDifficulty": {
         "kho": 13,
-        "de": 29,
-        "rat-kho": 24,
-        "trung-binh": 36,
+        "de": 27,
+        "rat-kho": 22,
+        "trung-binh": 35,
         "kha": 11
       }
     },
@@ -27,13 +27,13 @@
       "title": "Những vấn đề chung của Giáo dục học",
       "shortTitle": "Vấn đề chung của GDH",
       "summary": "Giáo dục là hiện tượng xã hội đặc biệt (bản chất, tính chất, chức năng xã hội), đối tượng – nhiệm vụ GDH, mục đích & nguyên lí giáo dục, và các yếu tố phát triển nhân cách.",
-      "total": 340,
+      "total": 313,
       "byDifficulty": {
         "kha": 38,
-        "de": 140,
-        "rat-kho": 49,
-        "trung-binh": 101,
-        "kho": 12
+        "de": 134,
+        "rat-kho": 44,
+        "trung-binh": 86,
+        "kho": 11
       }
     },
     {
@@ -41,13 +41,13 @@
       "code": "Chương 3",
       "title": "Hoạt động giáo dục ở nhà trường phổ thông",
       "shortTitle": "Hoạt động GD phổ thông",
-      "summary": "Hệ thống giáo dục quốc dân VN, NQ 29-NQ/TW, CT GDPT 2018 (TT 32/2018), mục tiêu từng cấp học, nguyên tắc – nội dung – phương pháp – hình thức và kiểm tra đánh giá hoạt động GD.",
-      "total": 125,
+      "summary": "Hệ thống giáo dục quốc dân VN, NQ 29-NQ/TW, CT GDPT 2018 (TT 32/2018), quá trình dạy học và cấu trúc – nguyên tắc – phương pháp – đánh giá hoạt động giáo dục ở trường phổ thông.",
+      "total": 152,
       "byDifficulty": {
-        "rat-kho": 17,
-        "de": 29,
+        "de": 34,
+        "rat-kho": 24,
+        "trung-binh": 74,
         "kha": 12,
-        "trung-binh": 59,
         "kho": 8
       }
     },
@@ -57,13 +57,13 @@
       "title": "Công tác chủ nhiệm lớp ở nhà trường phổ thông",
       "shortTitle": "Công tác GVCN lớp",
       "summary": "Chức năng, nhiệm vụ và năng lực của giáo viên chủ nhiệm lớp; tìm hiểu học sinh, xây dựng tập thể học sinh và phối hợp ba lực lượng (nhà trường – gia đình – xã hội).",
-      "total": 63,
+      "total": 62,
       "byDifficulty": {
         "kho": 10,
-        "trung-binh": 27,
-        "de": 14,
-        "rat-kho": 10,
-        "kha": 2
+        "trung-binh": 17,
+        "de": 13,
+        "kha": 12,
+        "rat-kho": 10
       }
     },
     {
@@ -72,22 +72,22 @@
       "title": "Tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông",
       "shortTitle": "Tổ chức HĐTN, hướng nghiệp",
       "summary": "Bản chất HĐTN/HN (TT 32/2018), 4 loại hình (SHDC, SHL, chủ đề thường xuyên, CLB), 5 bước thiết kế & 5 hoạt động tổ chức chủ đề, phương pháp và đánh giá kết quả HĐTN.",
-      "total": 125,
+      "total": 123,
       "byDifficulty": {
         "de": 43,
-        "trung-binh": 46,
-        "kho": 21,
+        "trung-binh": 45,
+        "kho": 20,
         "rat-kho": 7,
         "kha": 8
       }
     }
   ],
   "difficultyTotals": {
-    "kho": 64,
-    "de": 255,
+    "kho": 62,
+    "de": 251,
     "rat-kho": 107,
-    "trung-binh": 269,
-    "kha": 71
+    "trung-binh": 257,
+    "kha": 81
   },
   "realExamIndex": [
     {

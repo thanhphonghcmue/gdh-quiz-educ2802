@@ -231,7 +231,7 @@ export default function DeThiThatPage() {
             </div>
             <div className="gdh-exam-note">
               {isRandomMock
-                ? '(Đề thi thử rút ngẫu nhiên 50 câu từ toàn bộ 766 câu hỏi gốc thuộc 5 chương và 5 mức độ)'
+                ? `(Đề thi thử rút ngẫu nhiên 50 câu từ toàn bộ ${QUIZ_META.totalUniqueQuestions} câu hỏi gốc thuộc 5 chương và 5 mức độ)`
                 : '(Hình thức trắc nghiệm một đáp án A, B, C, D · Nguyên bản từ bộ đề trong thư mục học phần · Không lưu dữ liệu)'}
             </div>
           </section>
