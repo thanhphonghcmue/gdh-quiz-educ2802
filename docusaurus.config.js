@@ -85,6 +85,11 @@ const config = {
             position: 'left',
           },
           {
+            to: '/flashcard',
+            label: 'Flashcard',
+            position: 'left',
+          },
+          {
             href: 'https://github.com/thanhphonghcmue/gdh-quiz-educ2802',
             label: 'GitHub',
             position: 'right',
@@ -101,6 +106,7 @@ const config = {
               { label: 'Ôn theo từng chương', to: '/on-tap' },
               { label: 'Đề thi theo từng chương', to: '/de-theo-chuong' },
               { label: 'Đề thi thật (Form chuẩn)', to: '/de-thi-that' },
+              { label: 'Flashcard con số & từ khóa', to: '/flashcard' },
             ],
           },
           {

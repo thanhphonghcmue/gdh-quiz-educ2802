@@ -361,7 +361,7 @@ body {
 
 .gdh-mode-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
 }
 
@@ -1533,5 +1533,161 @@ body {
   }
   .gdh-exam-paper {
     padding: 1.1rem 1rem;
+  }
+}
+
+/* ===== 3D Flip Flashcard Deck (White & Navy) ===== */
+.gdh-fc-stage {
+  max-width: 740px;
+  margin: 0.75rem auto 2rem;
+}
+
+.gdh-fc-counter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.88rem;
+  color: var(--gdh-text-muted);
+}
+
+.gdh-fc-scene {
+  perspective: 1400px;
+  cursor: pointer;
+  outline: none;
+  margin-bottom: 1.15rem;
+}
+
+.gdh-fc-card {
+  position: relative;
+  width: 100%;
+  min-height: 310px;
+  transform-style: preserve-3d;
+  transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gdh-fc-scene.is-flipped .gdh-fc-card {
+  transform: rotateY(180deg);
+}
+
+.gdh-fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 14px 32px rgba(15, 37, 71, 0.09);
+}
+
+.gdh-fc-front {
+  background: #ffffff;
+  border: 2px solid var(--gdh-navy-800);
+  color: var(--gdh-navy-950);
+}
+
+.gdh-fc-back {
+  background: linear-gradient(145deg, #0f2547 0%, #16325b 60%, #1e4278 100%);
+  border: 2px solid #0f2547;
+  color: #ffffff;
+  transform: rotateY(180deg);
+}
+
+.gdh-fc-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.gdh-fc-page {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.75rem;
+  color: var(--gdh-text-subtle);
+  font-weight: 600;
+}
+
+.gdh-fc-type-number {
+  background: #eff6ff;
+  color: #1e40af;
+  border-color: #bfdbfe;
+}
+
+.gdh-fc-type-keyword {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.gdh-fc-type-pair {
+  background: #ecfdf5;
+  color: #065f46;
+  border-color: #a7f3d0;
+}
+
+.gdh-fc-hl-badge {
+  background: rgba(147, 197, 253, 0.2);
+  color: #dbeafe;
+  border-color: rgba(147, 197, 253, 0.35);
+}
+
+.gdh-fc-front-text {
+  font-size: 1.24rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--gdh-navy-950);
+  padding: 1.25rem 0.5rem;
+}
+
+.gdh-fc-back-highlight {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: #93c5fd;
+  text-align: center;
+  margin-top: 0.45rem;
+}
+
+.gdh-fc-back-text {
+  font-size: 0.96rem;
+  line-height: 1.62;
+  color: #f1f5f9;
+  white-space: pre-line;
+  padding: 0.75rem 0.25rem;
+}
+
+.gdh-fc-hint {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--gdh-text-subtle);
+  font-style: italic;
+}
+
+.gdh-fc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+@media (max-width: 600px) {
+  .gdh-fc-card {
+    min-height: 360px;
+  }
+  .gdh-fc-face {
+    padding: 1.2rem 1.15rem;
+  }
+  .gdh-fc-front-text {
+    font-size: 1.06rem;
+  }
+  .gdh-fc-back-highlight {
+    font-size: 1.15rem;
   }
 }

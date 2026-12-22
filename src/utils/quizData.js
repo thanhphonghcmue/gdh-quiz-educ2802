@@ -6,10 +6,12 @@ import ch4 from '../data/chapters/ch4.json';
 import ch5 from '../data/chapters/ch5.json';
 import realExams from '../data/realExams.json';
 import advancedMockExam from '../data/advancedMockExam.json';
+import flashcards from '../data/flashcards.json';
 
 export const QUIZ_META = meta;
 export const REAL_EXAMS = realExams;
 export const ADVANCED_MOCK_EXAM = advancedMockExam;
+export const FLASHCARDS = flashcards;
 
 export const CHAPTER_QUESTIONS = {
   1: ch1,

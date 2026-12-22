@@ -8,6 +8,7 @@ import {
   ArrowRight,
   ShieldCheck,
   GraduationCap,
+  Zap,
 } from 'lucide-react';
 import { QUIZ_META, DIFFICULTY_OPTIONS } from '../utils/quizData';
 
@@ -44,6 +45,9 @@ export default function Home() {
               </Link>
               <Link className="gdh-btn gdh-btn-secondary" to="/de-theo-chuong">
                 <Layers size={17} /> Đề theo 5 mức độ
+              </Link>
+              <Link className="gdh-btn gdh-btn-secondary" to="/flashcard">
+                <Zap size={17} /> Flashcard 38 trang
               </Link>
             </div>
           </div>
@@ -86,7 +90,7 @@ export default function Home() {
       <main>
         <section className="gdh-section">
           <div className="gdh-section-header">
-            <div className="gdh-section-eyebrow">3 phân hệ chính</div>
+            <div className="gdh-section-eyebrow">4 phân hệ chính</div>
             <h2 className="gdh-section-title">Chọn chế độ luyện tập phù hợp</h2>
             <p className="gdh-section-sub">
               Cấu trúc thanh điều hướng và trải nghiệm đọc kế thừa phong cách tài liệu học thuật
@@ -131,12 +135,27 @@ export default function Home() {
               </div>
               <h3>3. Đề thi thật</h3>
               <p>
-                {QUIZ_META.totalRealExams} bộ đề gốc theo đúng biểu mẫu đề thi kết thúc học phần
-                EDUC2802 (đầu đề HCMUE, đồng hồ đếm ngược, bảng điều hướng câu hỏi 1–N, thống kê
-                tỉ lệ đúng theo chương).
+                {QUIZ_META.totalRealExams} bộ đề gốc từ <em>gdh tai lieu 2026 1.pdf</em> kèm{' '}
+                <strong>Đề thử nâng cao 50 câu</strong> (đầu đề HCMUE, đồng hồ đếm ngược, thống kê
+                tỉ lệ đúng theo chương và làm lại câu sai vô hạn).
               </p>
               <span className="gdh-mode-link">
                 Vào phòng thi thử <ArrowRight size={15} />
+              </span>
+            </Link>
+
+            <Link className="gdh-mode-card" to="/flashcard">
+              <div className="gdh-mode-icon">
+                <Zap size={22} />
+              </div>
+              <h3>4. Flashcard Con số &amp; Từ khóa</h3>
+              <p>
+                <strong>80 thẻ lật 3D</strong> trích từ tài liệu chuyên sâu 38 trang: con số vàng,
+                trích dẫn kinh điển, 10 cặp khái niệm dễ nhầm &amp; từ khóa theo từng chuyên đề
+                Chương 1–5 (lọc thẻ chưa thuộc để ôn lại nhanh).
+              </p>
+              <span className="gdh-mode-link">
+                Mở bộ Flashcard <ArrowRight size={15} />
               </span>
             </Link>
           </div>
