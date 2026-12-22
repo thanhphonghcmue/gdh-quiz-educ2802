@@ -1,0 +1,209 @@
+import React from 'react';
+import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
+import {
+  BookOpen,
+  Layers,
+  FileCheck2,
+  ArrowRight,
+  ShieldCheck,
+  GraduationCap,
+} from 'lucide-react';
+import { QUIZ_META, DIFFICULTY_OPTIONS } from '../utils/quizData';
+
+export default function Home() {
+  return (
+    <Layout
+      title="Ôn tập & Thi trắc nghiệm Giáo dục học"
+      description="Trang web tĩnh ôn tập và luyện đề thi trắc nghiệm học phần Giáo dục học (EDUC2802 — HCMUE) thiết kế trên nền tảng Docusaurus."
+    >
+      <header className="gdh-hero">
+        <div className="gdh-hero-inner">
+          <div>
+            <div className="gdh-hero-badge">
+              <GraduationCap size={15} />
+              {QUIZ_META.courseCode} · {QUIZ_META.credits} tín chỉ · HCMUE
+            </div>
+            <h1 className="gdh-hero-title">
+              Cổng luyện thi trắc nghiệm <span>Giáo dục học</span>
+            </h1>
+            <p className="gdh-hero-desc">
+              Toàn bộ câu hỏi được trích xuất nguyên bản từ các bộ tài liệu và đề thi trong thư
+              mục học phần của bạn. Hình thức trắc nghiệm một đáp án (A, B, C, D), kèm tùy chọn
+              mở lời giải thích vì sao đáp án đúng và các phương án khác sai.
+            </p>
+            <div className="gdh-hero-actions">
+              <Link className="gdh-btn gdh-btn-primary" to="/de-thi-that">
+                <FileCheck2 size={17} /> Làm đề thi thật ngay
+              </Link>
+              <Link className="gdh-btn gdh-btn-secondary" to="/on-tap">
+                <BookOpen size={17} /> Ôn theo từng chương
+              </Link>
+              <Link className="gdh-btn gdh-btn-secondary" to="/de-theo-chuong">
+                <Layers size={17} /> Đề theo 5 mức độ
+              </Link>
+            </div>
+          </div>
+
+          <div className="gdh-hero-stats-card">
+            <div className="gdh-stats-grid">
+              <div className="gdh-stat-tile">
+                <div className="gdh-stat-value">{QUIZ_META.totalUniqueQuestions}</div>
+                <div className="gdh-stat-label">Câu hỏi gốc (đã lọc trùng)</div>
+              </div>
+              <div className="gdh-stat-tile">
+                <div className="gdh-stat-value">{QUIZ_META.totalRealExams}</div>
+                <div className="gdh-stat-label">Đề thi thật nguyên bản</div>
+              </div>
+              <div className="gdh-stat-tile">
+                <div className="gdh-stat-value">{QUIZ_META.chapters.length}</div>
+                <div className="gdh-stat-label">Chương học phần</div>
+              </div>
+              <div className="gdh-stat-tile">
+                <div className="gdh-stat-value">5</div>
+                <div className="gdh-stat-label">Mức độ phân hóa</div>
+              </div>
+            </div>
+            <div className="gdh-notice-strip">
+              <ShieldCheck size={18} style={{ flexShrink: 0, marginTop: 1 }} />
+              <span>
+                <strong>Web tĩnh 100%:</strong> Không đăng nhập, không thu thập và không lưu trữ
+                dữ liệu làm bài (mọi trạng thái sẽ đặt lại khi tải lại trang).
+              </span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section className="gdh-section">
+          <div className="gdh-section-header">
+            <div className="gdh-section-eyebrow">3 phân hệ chính</div>
+            <h2 className="gdh-section-title">Chọn chế độ luyện tập phù hợp</h2>
+            <p className="gdh-section-sub">
+              Cấu trúc thanh điều hướng và trải nghiệm đọc kế thừa phong cách tài liệu học thuật
+              của Docusaurus trên tông màu Trắng – Xanh Navy.
+            </p>
+          </div>
+
+          <div className="gdh-mode-grid">
+            <Link className="gdh-mode-card" to="/on-tap">
+              <div className="gdh-mode-icon">
+                <BookOpen size={22} />
+              </div>
+              <h3>1. Ôn theo từng chương</h3>
+              <p>
+                Học lần lượt từ Chương 1 đến Chương 5, kiểm tra ngay khi chọn đáp án A/B/C/D,
+                lọc theo độ khó hoặc tìm kiếm từ khóa, xáo trộn câu hỏi và bật/tắt lời giải thích
+                trực tiếp dưới mỗi câu.
+              </p>
+              <span className="gdh-mode-link">
+                Bắt đầu ôn tập <ArrowRight size={15} />
+              </span>
+            </Link>
+
+            <Link className="gdh-mode-card" to="/de-theo-chuong">
+              <div className="gdh-mode-icon">
+                <Layers size={22} />
+              </div>
+              <h3>2. Đề thi theo từng chương</h3>
+              <p>
+                Tự chọn chương (1–5), chọn mức độ <strong>Dễ, Trung bình, Khá, Khó, Rất khó</strong>{' '}
+                hoặc <strong>Ngẫu nhiên</strong>, chọn số lượng câu (10 / 20 / 30 / Tất cả), làm
+                bài và chấm điểm thang 10.
+              </p>
+              <span className="gdh-mode-link">
+                Tạo đề theo chương <ArrowRight size={15} />
+              </span>
+            </Link>
+
+            <Link className="gdh-mode-card" to="/de-thi-that">
+              <div className="gdh-mode-icon">
+                <FileCheck2 size={22} />
+              </div>
+              <h3>3. Đề thi thật</h3>
+              <p>
+                {QUIZ_META.totalRealExams} bộ đề gốc theo đúng biểu mẫu đề thi kết thúc học phần
+                EDUC2802 (đầu đề HCMUE, đồng hồ đếm ngược, bảng điều hướng câu hỏi 1–N, thống kê
+                tỉ lệ đúng theo chương).
+              </p>
+              <span className="gdh-mode-link">
+                Vào phòng thi thử <ArrowRight size={15} />
+              </span>
+            </Link>
+          </div>
+        </section>
+
+        <section className="gdh-section" style={{ paddingTop: 0 }}>
+          <div className="gdh-section-header">
+            <div className="gdh-section-eyebrow">Thống kê ngân hàng câu hỏi</div>
+            <h2 className="gdh-section-title">Phân bố theo chương và 5 mức độ</h2>
+            <p className="gdh-section-sub">
+              Số liệu thực tế sau khi lọc bỏ câu hỏi trùng lặp và câu hỏi không đúng định dạng 4
+              phương án A, B, C, D.
+            </p>
+          </div>
+
+          <div className="gdh-table-wrap">
+            <table className="gdh-table">
+              <thead>
+                <tr>
+                  <th>Chương</th>
+                  {DIFFICULTY_OPTIONS.map((d) => (
+                    <th key={d.key}>{d.label}</th>
+                  ))}
+                  <th>Tổng</th>
+                  <th>Thao tác</th>
+                </tr>
+              </thead>
+              <tbody>
+                {QUIZ_META.chapters.map((ch) => (
+                  <tr key={ch.id}>
+                    <td>
+                      <strong style={{ color: 'var(--gdh-navy-950)' }}>{ch.code}</strong>
+                      <div style={{ fontSize: '0.82rem', color: 'var(--gdh-text-subtle)' }}>
+                        {ch.title}
+                      </div>
+                    </td>
+                    {DIFFICULTY_OPTIONS.map((d) => (
+                      <td key={d.key} className="gdh-num">
+                        {ch.byDifficulty?.[d.key] || 0}
+                      </td>
+                    ))}
+                    <td className="gdh-num" style={{ color: 'var(--gdh-navy-800)' }}>
+                      {ch.total}
+                    </td>
+                    <td>
+                      <Link
+                        className="gdh-btn gdh-btn-secondary gdh-btn-sm"
+                        to={`/on-tap?ch=${ch.id}`}
+                      >
+                        Ôn ngay
+                      </Link>
+                    </td>
+                  </tr>
+                ))}
+                <tr style={{ background: 'var(--gdh-navy-50)', fontWeight: 700 }}>
+                  <td style={{ color: 'var(--gdh-navy-900)' }}>Tổng cộng toàn học phần</td>
+                  {DIFFICULTY_OPTIONS.map((d) => (
+                    <td key={d.key} className="gdh-num" style={{ color: 'var(--gdh-navy-900)' }}>
+                      {QUIZ_META.difficultyTotals?.[d.key] || 0}
+                    </td>
+                  ))}
+                  <td className="gdh-num" style={{ color: 'var(--gdh-navy-900)' }}>
+                    {QUIZ_META.totalUniqueQuestions}
+                  </td>
+                  <td>
+                    <Link className="gdh-btn gdh-btn-primary gdh-btn-sm" to="/de-theo-chuong">
+                      Luyện đề
+                    </Link>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </Layout>
+  );
+}
