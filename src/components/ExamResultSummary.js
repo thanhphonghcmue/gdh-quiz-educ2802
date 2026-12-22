@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, RotateCcw } from 'lucide-react';
+import { Award, RotateCcw, RefreshCw } from 'lucide-react';
 
 export default function ExamResultSummary({
   results,
@@ -7,6 +7,9 @@ export default function ExamResultSummary({
   filterMode,
   onFilterChange,
   onReset,
+  onRetryWrong,
+  onRetryWrongAndSkipped,
+  roundNumber = 1,
 }) {
   const verdict =
     results.score10 >= 8.5
@@ -16,6 +19,8 @@ export default function ExamResultSummary({
         : results.score10 >= 5
           ? 'Đạt yêu cầu — Cần củng cố thêm các khái niệm dễ nhầm'
           : 'Cần ôn tập kỹ hơn theo từng chương';
+
+  const wrongAndSkipCount = results.wrong + results.unanswered;
 
   return (
     <section className="gdh-result-card" aria-label={title}>
@@ -32,10 +37,14 @@ export default function ExamResultSummary({
               color: 'var(--gdh-navy-950)',
               display: 'flex',
               alignItems: 'center',
+              flexWrap: 'wrap',
               gap: '0.45rem',
             }}
           >
             <Award size={20} color="#16325b" /> {title} ({results.percent}%)
+            {roundNumber > 1 && (
+              <span className="gdh-badge gdh-badge-ch">Vòng làm lại #{roundNumber}</span>
+            )}
           </h2>
           <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--gdh-text-muted)' }}>
             {verdict}
@@ -94,9 +103,31 @@ export default function ExamResultSummary({
           </button>
         </div>
 
-        <button type="button" className="gdh-btn gdh-btn-secondary gdh-btn-sm" onClick={onReset}>
-          <RotateCcw size={14} /> Làm lại
-        </button>
+        <div className="gdh-chip-group">
+          {onRetryWrong && results.wrong > 0 && (
+            <button
+              type="button"
+              className="gdh-btn gdh-btn-danger gdh-btn-sm"
+              onClick={onRetryWrong}
+            >
+              <RefreshCw size={14} /> Làm lại {results.wrong} câu sai
+            </button>
+          )}
+          {onRetryWrongAndSkipped &&
+            results.unanswered > 0 &&
+            wrongAndSkipCount > results.wrong && (
+              <button
+                type="button"
+                className="gdh-btn gdh-btn-primary gdh-btn-sm"
+                onClick={onRetryWrongAndSkipped}
+              >
+                <RefreshCw size={14} /> Làm lại sai &amp; chưa làm ({wrongAndSkipCount})
+              </button>
+            )}
+          <button type="button" className="gdh-btn gdh-btn-secondary gdh-btn-sm" onClick={onReset}>
+            <RotateCcw size={14} /> Làm lại cả đề
+          </button>
+        </div>
       </div>
     </section>
   );

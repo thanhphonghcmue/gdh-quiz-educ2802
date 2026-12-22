@@ -23,6 +23,7 @@ export default function QuestionCard({
   submitted = false,
   autoShowExplanation = false,
   showSource = true,
+  missCount = 0,
 }) {
   const [showExp, setShowExp] = useState(false);
 
@@ -62,6 +63,19 @@ export default function QuestionCard({
           <span className={`gdh-badge gdh-diff-${question.difficulty}`}>
             {getDifficultyLabel(question.difficulty)}
           </span>
+          {missCount >= 2 && (
+            <span
+              className="gdh-badge"
+              style={{
+                background: '#fef2f2',
+                color: '#991b1b',
+                borderColor: '#fca5a5',
+              }}
+              title={`Bạn đã trả lời sai câu này ${missCount} lần trong phiên hiện tại`}
+            >
+              Hay sai: {missCount} lần
+            </span>
+          )}
           {showSource && question.source && (
             <span className="gdh-badge gdh-badge-src" title={question.source}>
               {question.source}

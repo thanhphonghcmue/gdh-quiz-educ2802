@@ -5,6 +5,7 @@ import { useLocation } from '@docusaurus/router';
 import {
   Shuffle,
   RotateCcw,
+  RefreshCw,
   ChevronRight,
   ChevronLeft,
   Menu,
@@ -29,6 +30,8 @@ export default function OnTapPage() {
   const [searchText, setSearchText] = useState('');
   const [autoExplain, setAutoExplain] = useState(false);
   const [answersMap, setAnswersMap] = useState({});
+  const [wrongCounts, setWrongCounts] = useState({}); // in-memory miss counter
+  const [wrongOnlyFilter, setWrongOnlyFilter] = useState('all'); // 'all' | 'wrong' | 'repeat'
   const [orderIds, setOrderIds] = useState(null);
   const [page, setPage] = useState(1);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -54,6 +57,11 @@ export default function OnTapPage() {
     if (diffFilter !== 'all') {
       list = list.filter((q) => q.difficulty === diffFilter);
     }
+    if (wrongOnlyFilter === 'wrong') {
+      list = list.filter((q) => (wrongCounts[q.id] || 0) >= 1);
+    } else if (wrongOnlyFilter === 'repeat') {
+      list = list.filter((q) => (wrongCounts[q.id] || 0) >= 2);
+    }
     const kw = searchText.trim().toLowerCase();
     if (kw) {
       list = list.filter((q) => {
@@ -78,7 +86,7 @@ export default function OnTapPage() {
       );
     }
     return list;
-  }, [rawQuestions, diffFilter, searchText, orderIds]);
+  }, [rawQuestions, diffFilter, wrongOnlyFilter, wrongCounts, searchText, orderIds]);
 
   const totalPages = Math.max(1, Math.ceil(filteredQuestions.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -91,19 +99,25 @@ export default function OnTapPage() {
   const chapterStats = useMemo(() => {
     let answered = 0;
     let correct = 0;
+    let everWrong = 0;
+    let repeatWrong = 0;
     for (const q of rawQuestions) {
       const picked = answersMap[q.id];
       if (picked) {
         answered += 1;
         if (picked === q.answer) correct += 1;
       }
+      const mc = wrongCounts[q.id] || 0;
+      if (mc >= 1) everWrong += 1;
+      if (mc >= 2) repeatWrong += 1;
     }
-    return { answered, correct, total: rawQuestions.length };
-  }, [rawQuestions, answersMap]);
+    return { answered, correct, everWrong, repeatWrong, total: rawQuestions.length };
+  }, [rawQuestions, answersMap, wrongCounts]);
 
   const handleSelectChapter = (chId) => {
     setActiveChapter(chId);
     setDiffFilter('all');
+    setWrongOnlyFilter('all');
     setSearchText('');
     setOrderIds(null);
     setPage(1);
@@ -112,7 +126,28 @@ export default function OnTapPage() {
   };
 
   const handlePick = (qId, optKey) => {
+    const qObj = rawQuestions.find((x) => x.id === qId);
     setAnswersMap((prev) => ({ ...prev, [qId]: optKey }));
+    if (qObj && optKey !== qObj.answer) {
+      setWrongCounts((prev) => ({ ...prev, [qId]: (prev[qId] || 0) + 1 }));
+    }
+  };
+
+  const handleRetryWrong = (minMiss = 1) => {
+    const targetIds = rawQuestions
+      .filter((q) => (wrongCounts[q.id] || 0) >= minMiss)
+      .map((q) => q.id);
+    if (targetIds.length === 0) return;
+    setAnswersMap((prev) => {
+      const next = { ...prev };
+      for (const id of targetIds) delete next[id];
+      return next;
+    });
+    setWrongOnlyFilter(minMiss >= 2 ? 'repeat' : 'wrong');
+    setDiffFilter('all');
+    setOrderIds(shuffleArray(targetIds));
+    setPage(1);
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleShuffle = () => {
@@ -126,6 +161,7 @@ export default function OnTapPage() {
       for (const q of rawQuestions) delete next[q.id];
       return next;
     });
+    setWrongOnlyFilter('all');
     setOrderIds(null);
     setPage(1);
   };
@@ -193,6 +229,22 @@ export default function OnTapPage() {
             <div>
               Đúng: <strong style={{ color: '#059669' }}>{chapterStats.correct}</strong>
             </div>
+            <div>
+              Từng sai: <strong style={{ color: '#dc2626' }}>{chapterStats.everWrong}</strong>
+              {chapterStats.repeatWrong > 0 && (
+                <span> (sai ≥2 lần: {chapterStats.repeatWrong})</span>
+              )}
+            </div>
+            {chapterStats.everWrong > 0 && (
+              <button
+                type="button"
+                className="gdh-btn gdh-btn-danger gdh-btn-sm"
+                style={{ width: '100%', marginTop: 8 }}
+                onClick={() => handleRetryWrong(1)}
+              >
+                <RefreshCw size={13} /> Làm lại {chapterStats.everWrong} câu sai
+              </button>
+            )}
             <div style={{ fontSize: '0.73rem', color: 'var(--gdh-text-subtle)', marginTop: 6 }}>
               Dữ liệu chỉ tồn tại trong phiên này (không lưu vào trình duyệt).
             </div>
@@ -274,6 +326,37 @@ export default function OnTapPage() {
               <div className="gdh-chip-group">
                 <button
                   type="button"
+                  className={`gdh-chip ${wrongOnlyFilter === 'wrong' ? 'active' : ''}`}
+                  disabled={chapterStats.everWrong === 0}
+                  onClick={() => {
+                    setWrongOnlyFilter((prev) => (prev === 'wrong' ? 'all' : 'wrong'));
+                    setPage(1);
+                  }}
+                >
+                  Từng sai ({chapterStats.everWrong})
+                </button>
+                <button
+                  type="button"
+                  className={`gdh-chip ${wrongOnlyFilter === 'repeat' ? 'active' : ''}`}
+                  disabled={chapterStats.repeatWrong === 0}
+                  onClick={() => {
+                    setWrongOnlyFilter((prev) => (prev === 'repeat' ? 'all' : 'repeat'));
+                    setPage(1);
+                  }}
+                >
+                  Hay sai ≥2 lần ({chapterStats.repeatWrong})
+                </button>
+                {chapterStats.everWrong > 0 && (
+                  <button
+                    type="button"
+                    className="gdh-btn gdh-btn-danger gdh-btn-sm"
+                    onClick={() => handleRetryWrong(wrongOnlyFilter === 'repeat' ? 2 : 1)}
+                  >
+                    <RefreshCw size={14} /> Làm lại câu sai
+                  </button>
+                )}
+                <button
+                  type="button"
                   className="gdh-btn gdh-btn-secondary gdh-btn-sm"
                   onClick={handleShuffle}
                 >
@@ -318,6 +401,7 @@ export default function OnTapPage() {
                   onSelect={handlePick}
                   mode="practice"
                   autoShowExplanation={autoExplain}
+                  missCount={wrongCounts[q.id] || 0}
                 />
               ))}
 

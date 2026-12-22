@@ -42,6 +42,8 @@ export default function DeTheoChuongPage() {
   // Active quiz session state (in-memory only, zero persistence)
   const [quizSession, setQuizSession] = useState(null);
   const [answersMap, setAnswersMap] = useState({});
+  const [wrongCounts, setWrongCounts] = useState({}); // in-memory miss counter
+  const [roundNumber, setRoundNumber] = useState(1);
   const [submitted, setSubmitted] = useState(false);
   const [remainingSeconds, setRemainingSeconds] = useState(null);
   const [resultFilter, setResultFilter] = useState('all');
@@ -115,10 +117,35 @@ export default function DeTheoChuongPage() {
       durationSeconds: duration,
     });
     setAnswersMap({});
+    setRoundNumber(1);
     setSubmitted(false);
     setResultFilter('all');
     setRemainingSeconds(duration);
     setMobileMenuOpen(false);
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleRetryQuestions = (includeUnanswered = false) => {
+    if (!quizSession) return;
+    const toRetry = quizSession.questions.filter((q) => {
+      const picked = answersMap[q.id];
+      if (includeUnanswered) return !picked || picked !== q.answer;
+      return Boolean(picked) && picked !== q.answer;
+    });
+    if (toRetry.length === 0) return;
+    const shuffled = shuffleArray(toRetry);
+    const duration = useTimer ? Math.max(3, Math.ceil(shuffled.length * 1.2)) * 60 : null;
+    setQuizSession((prev) => ({
+      ...prev,
+      questions: shuffled,
+      durationSeconds: duration,
+      isRetryRound: true,
+    }));
+    setRoundNumber((prev) => prev + 1);
+    setAnswersMap({});
+    setSubmitted(false);
+    setResultFilter('all');
+    setRemainingSeconds(duration);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -127,6 +154,7 @@ export default function DeTheoChuongPage() {
     setQuizSession(null);
     setSubmitted(false);
     setAnswersMap({});
+    setRoundNumber(1);
     setMobileMenuOpen(false);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -137,6 +165,18 @@ export default function DeTheoChuongPage() {
   };
 
   const handleSubmit = () => {
+    if (quizSession && !submitted) {
+      setWrongCounts((prev) => {
+        const next = { ...prev };
+        for (const q of quizSession.questions) {
+          const picked = answersMap[q.id];
+          if (picked && picked !== q.answer) {
+            next[q.id] = (next[q.id] || 0) + 1;
+          }
+        }
+        return next;
+      });
+    }
     setSubmitted(true);
     setResultFilter('all');
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -463,6 +503,9 @@ export default function DeTheoChuongPage() {
                     filterMode={resultFilter}
                     onFilterChange={setResultFilter}
                     onReset={handleResetSameConfig}
+                    onRetryWrong={() => handleRetryQuestions(false)}
+                    onRetryWrongAndSkipped={() => handleRetryQuestions(true)}
+                    roundNumber={roundNumber}
                   />
                   <div className="gdh-toolbar" style={{ padding: '0.7rem 1rem' }}>
                     <label className="gdh-toggle-label">
@@ -490,6 +533,7 @@ export default function DeTheoChuongPage() {
                     mode="exam"
                     submitted={submitted}
                     autoShowExplanation={submitted && autoExplainAfterSubmit}
+                    missCount={wrongCounts[q.id] || 0}
                   />
                 ))
               )}

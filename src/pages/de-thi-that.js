@@ -23,6 +23,8 @@ export default function DeThiThatPage() {
   const [started, setStarted] = useState(false);
   const [sessionQuestions, setSessionQuestions] = useState([]);
   const [answersMap, setAnswersMap] = useState({});
+  const [wrongCounts, setWrongCounts] = useState({}); // in-memory miss counter
+  const [roundNumber, setRoundNumber] = useState(1);
   const [submitted, setSubmitted] = useState(false);
   const [remainingSeconds, setRemainingSeconds] = useState(0);
   const [resultFilter, setResultFilter] = useState('all');
@@ -88,11 +90,30 @@ export default function DeThiThatPage() {
     }
     setSessionQuestions(questionsToRun);
     setAnswersMap({});
+    setRoundNumber(1);
     setSubmitted(false);
     setResultFilter('all');
     setAutoExplain(false);
     setRemainingSeconds((activeExam.durationMinutes || 90) * 60);
     setStarted(true);
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleRetryQuestions = (includeUnanswered = false) => {
+    const toRetry = sessionQuestions.filter((q) => {
+      const picked = answersMap[q.id];
+      if (includeUnanswered) return !picked || picked !== q.answer;
+      return Boolean(picked) && picked !== q.answer;
+    });
+    if (toRetry.length === 0) return;
+    const shuffled = shuffleArray(toRetry);
+    setSessionQuestions(shuffled);
+    setAnswersMap({});
+    setRoundNumber((prev) => prev + 1);
+    setSubmitted(false);
+    setResultFilter('all');
+    setAutoExplain(false);
+    setRemainingSeconds(Math.max(3, Math.ceil(shuffled.length * 1.2)) * 60);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -102,6 +123,18 @@ export default function DeThiThatPage() {
   };
 
   const handleSubmit = () => {
+    if (started && !submitted) {
+      setWrongCounts((prev) => {
+        const next = { ...prev };
+        for (const q of sessionQuestions) {
+          const picked = answersMap[q.id];
+          if (picked && picked !== q.answer) {
+            next[q.id] = (next[q.id] || 0) + 1;
+          }
+        }
+        return next;
+      });
+    }
     setSubmitted(true);
     setResultFilter('all');
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -326,6 +359,9 @@ export default function DeThiThatPage() {
                     filterMode={resultFilter}
                     onFilterChange={setResultFilter}
                     onReset={() => handleStartExam()}
+                    onRetryWrong={() => handleRetryQuestions(false)}
+                    onRetryWrongAndSkipped={() => handleRetryQuestions(true)}
+                    roundNumber={roundNumber}
                   />
                   <div className="gdh-toolbar" style={{ padding: '0.7rem 1rem' }}>
                     <label className="gdh-toggle-label">
@@ -354,6 +390,7 @@ export default function DeThiThatPage() {
                     submitted={submitted}
                     autoShowExplanation={submitted && autoExplain}
                     showSource={isRandomMock || isAdvancedMock}
+                    missCount={wrongCounts[q.id] || 0}
                   />
                 ))
               )}
