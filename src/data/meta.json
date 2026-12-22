@@ -3,8 +3,8 @@
   "courseCode": "EDUC2802",
   "credits": 4,
   "totalUniqueQuestions": 818,
-  "totalRealExams": 9,
-  "totalRealExamQuestions": 462,
+  "totalRealExams": 7,
+  "totalRealExamQuestions": 362,
   "chapters": [
     {
       "id": 1,
@@ -93,67 +93,54 @@
     {
       "id": "de-1a",
       "title": "Đề ôn thi số 1 (Bản A)",
-      "subtitle": "EDUC2802 · 50 câu · 90 phút",
+      "subtitle": "EDUC2802 · 50 câu · 90 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 90,
       "questionCount": 50
     },
     {
       "id": "de-1b",
       "title": "Đề ôn thi số 1 (Bản B)",
-      "subtitle": "EDUC2802 · 50 câu · 90 phút",
+      "subtitle": "EDUC2802 · 50 câu · 90 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 90,
       "questionCount": 50
     },
     {
       "id": "de-2",
       "title": "Đề ôn thi số 2",
-      "subtitle": "EDUC2802 · 50 câu · 90 phút",
+      "subtitle": "EDUC2802 · 50 câu · 90 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 90,
       "questionCount": 50
     },
     {
       "id": "de-4",
       "title": "Đề ôn thi số 4",
-      "subtitle": "EDUC2802 · 50 câu · 90 phút",
-      "durationMinutes": 90,
-      "questionCount": 50
-    },
-    {
-      "id": "de-thu-3",
-      "title": "Đề thi thử số 3 (Đã sửa)",
-      "subtitle": "Đề thi thử tổng hợp · 50 câu · 90 phút",
-      "durationMinutes": 90,
-      "questionCount": 50
-    },
-    {
-      "id": "de-gdh-docx",
-      "title": "Đề tổng hợp 50 câu (gdh.docx)",
-      "subtitle": "Bộ đề tổng hợp 50 câu · 90 phút",
+      "subtitle": "EDUC2802 · 50 câu · 90 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 90,
       "questionCount": 50
     },
     {
       "id": "de-40c",
       "title": "Đề ôn tổng hợp 38 câu (Bản 40c)",
-      "subtitle": "Bộ câu hỏi tổng hợp · 38 câu · 60 phút",
+      "subtitle": "Bộ câu hỏi tổng hợp · 38 câu · 60 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 60,
       "questionCount": 38
     },
     {
       "id": "de-c3",
       "title": "Đề chuyên đề Chương 3",
-      "subtitle": "Ôn chuyên sâu Chương 3 · 50 câu · 75 phút",
+      "subtitle": "Ôn chuyên sâu Chương 3 · 50 câu · 75 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 75,
       "questionCount": 50
     },
     {
       "id": "de-c5",
       "title": "Đề chuyên đề Chương 5",
-      "subtitle": "Ôn chuyên sâu Chương 5 · 74 câu · 90 phút",
+      "subtitle": "Ôn chuyên sâu Chương 5 · 74 câu · 90 phút · gdh tai lieu 2026 1.pdf",
       "durationMinutes": 90,
       "questionCount": 74
     }
   ],
   "totalOriginalQuestions": 758,
-  "totalAuthoredHardQuestions": 60
+  "totalAuthoredHardQuestions": 60,
+  "realExamSource": "gdh tai lieu 2026 1.pdf"
 }

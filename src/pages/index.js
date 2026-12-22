@@ -59,7 +59,9 @@ export default function Home() {
               </div>
               <div className="gdh-stat-tile">
                 <div className="gdh-stat-value">{QUIZ_META.totalRealExams}</div>
-                <div className="gdh-stat-label">Đề thi thật nguyên bản</div>
+                <div className="gdh-stat-label">
+                  Đề thi thật (chỉ lấy <em>gdh tai lieu 2026 1.pdf</em>)
+                </div>
               </div>
               <div className="gdh-stat-tile">
                 <div className="gdh-stat-value">{QUIZ_META.chapters.length}</div>

@@ -1,19 +1,21 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
-import { ChevronRight, Play, Menu, X, FileCheck2, Shuffle } from 'lucide-react';
+import { ChevronRight, Play, Menu, X, FileCheck2, Shuffle, Flame } from 'lucide-react';
 import QuestionCard from '../components/QuestionCard';
 import QuizNavigator from '../components/QuizNavigator';
 import ExamResultSummary from '../components/ExamResultSummary';
 import {
   QUIZ_META,
   REAL_EXAMS,
+  ADVANCED_MOCK_EXAM,
   ALL_CHAPTER_QUESTIONS,
   shuffleArray,
   computeQuizResults,
 } from '../utils/quizData';
 
 const RANDOM_MOCK_ID = 'mock-random-50';
+const ADVANCED_MOCK_ID = ADVANCED_MOCK_EXAM.id;
 
 export default function DeThiThatPage() {
   const [selectedExamId, setSelectedExamId] = useState(REAL_EXAMS[0]?.id || '');
@@ -28,6 +30,7 @@ export default function DeThiThatPage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const isRandomMock = selectedExamId === RANDOM_MOCK_ID;
+  const isAdvancedMock = selectedExamId === ADVANCED_MOCK_ID;
 
   const activeExam = useMemo(() => {
     if (isRandomMock) {
@@ -39,8 +42,11 @@ export default function DeThiThatPage() {
         questions: [],
       };
     }
+    if (isAdvancedMock) {
+      return ADVANCED_MOCK_EXAM;
+    }
     return REAL_EXAMS.find((e) => e.id === selectedExamId) || REAL_EXAMS[0];
-  }, [selectedExamId, isRandomMock]);
+  }, [selectedExamId, isRandomMock, isAdvancedMock]);
 
   const expectedCount = isRandomMock ? 50 : activeExam?.questions?.length || 0;
 
@@ -151,7 +157,7 @@ export default function DeThiThatPage() {
       <div className={started ? 'gdh-shell gdh-shell-with-toc' : 'gdh-shell'}>
         <aside className={`gdh-sidebar ${mobileMenuOpen ? 'mobile-open' : ''}`}>
           <div className="gdh-sidebar-heading">
-            Bộ đề thi thật ({REAL_EXAMS.length} đề)
+            Đề thi thật · PDF gốc ({REAL_EXAMS.length} đề)
           </div>
           {REAL_EXAMS.map((ex) => (
             <button
@@ -169,8 +175,23 @@ export default function DeThiThatPage() {
           ))}
 
           <div className="gdh-sidebar-heading" style={{ marginTop: '0.95rem' }}>
-            Phòng thi trộn ngẫu nhiên
+            Đề thi thử phát triển thêm
           </div>
+          <button
+            type="button"
+            className={`gdh-sidebar-item ${isAdvancedMock ? 'active' : ''}`}
+            onClick={() => handleSelectExam(ADVANCED_MOCK_ID)}
+          >
+            <div className="gdh-sidebar-item-top">
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                <Flame size={14} /> Đề thử nâng cao (Khó)
+              </span>
+              <span className="gdh-count-pill">{ADVANCED_MOCK_EXAM.questions.length}</span>
+            </div>
+            <div className="gdh-sidebar-item-sub">
+              26 Rất khó + 24 Khó theo ma trận thật · 90 phút
+            </div>
+          </button>
           <button
             type="button"
             className={`gdh-sidebar-item ${isRandomMock ? 'active' : ''}`}
@@ -232,7 +253,9 @@ export default function DeThiThatPage() {
             <div className="gdh-exam-note">
               {isRandomMock
                 ? `(Đề thi thử rút ngẫu nhiên 50 câu từ toàn bộ ${QUIZ_META.totalUniqueQuestions} câu — gồm ${QUIZ_META.totalOriginalQuestions || 758} câu gốc & ${QUIZ_META.totalAuthoredHardQuestions || 60} câu nâng cao)`
-                : '(Hình thức trắc nghiệm một đáp án A, B, C, D · Nguyên bản từ bộ đề trong thư mục học phần · Không lưu dữ liệu)'}
+                : isAdvancedMock
+                  ? '(Đề thi thử phát triển chuyên sâu theo đúng ma trận thật: 8 Ch1 · 13 Ch2 · 10 Ch3 · 9 Ch4 · 10 Ch5 — toàn bộ 26 câu Rất khó + 24 câu Khó)'
+                  : '(Nguyên bản 100% trích duy nhất từ file gdh tai lieu 2026 1.pdf · 1 đáp án A, B, C, D · Không lưu dữ liệu)'}
             </div>
           </section>
 
@@ -330,7 +353,7 @@ export default function DeThiThatPage() {
                     mode="exam"
                     submitted={submitted}
                     autoShowExplanation={submitted && autoExplain}
-                    showSource={isRandomMock}
+                    showSource={isRandomMock || isAdvancedMock}
                   />
                 ))
               )}
