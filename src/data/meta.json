@@ -9,29 +9,29 @@
     {
       "id": 1,
       "code": "Chương 1",
-      "title": "Giáo dục học là một khoa học",
-      "shortTitle": "GDH là một khoa học",
-      "summary": "Hiện tượng giáo dục, tính chất, khái niệm cơ bản, chức năng xã hội, đối tượng – nhiệm vụ – phương pháp nghiên cứu của Giáo dục học.",
-      "total": 117,
+      "title": "Nhập môn nghề giáo",
+      "shortTitle": "Nhập môn nghề giáo",
+      "summary": "Hoạt động sư phạm và nhân cách người giáo viên phổ thông: vai trò, đặc điểm lao động sư phạm, tiêu chuẩn, nhiệm vụ, quyền hạn (Luật GD 2019, TT 20/2018) và phát triển nghề nghiệp.",
+      "total": 113,
       "byDifficulty": {
-        "kho": 14,
+        "kho": 13,
         "de": 29,
         "rat-kho": 24,
-        "trung-binh": 39,
+        "trung-binh": 36,
         "kha": 11
       }
     },
     {
       "id": 2,
       "code": "Chương 2",
-      "title": "Giáo dục và sự phát triển nhân cách",
-      "shortTitle": "GD & Phát triển nhân cách",
-      "summary": "Khái niệm con người, cá nhân, nhân cách; 4 yếu tố ảnh hưởng (bẩm sinh di truyền, môi trường, giáo dục, hoạt động cá nhân) và giáo dục theo lứa tuổi.",
-      "total": 342,
+      "title": "Những vấn đề chung của Giáo dục học",
+      "shortTitle": "Vấn đề chung của GDH",
+      "summary": "Giáo dục là hiện tượng xã hội đặc biệt (bản chất, tính chất, chức năng xã hội), đối tượng – nhiệm vụ GDH, mục đích & nguyên lí giáo dục, và các yếu tố phát triển nhân cách.",
+      "total": 340,
       "byDifficulty": {
         "kha": 38,
-        "de": 141,
-        "rat-kho": 50,
+        "de": 140,
+        "rat-kho": 49,
         "trung-binh": 101,
         "kho": 12
       }
@@ -41,37 +41,37 @@
       "code": "Chương 3",
       "title": "Hoạt động giáo dục ở nhà trường phổ thông",
       "shortTitle": "Hoạt động GD phổ thông",
-      "summary": "Mục tiêu, hệ thống giáo dục quốc dân, chương trình GDPT 2018, nguyên tắc, phương pháp, kiểm tra đánh giá và hình thức tổ chức hoạt động giáo dục.",
-      "total": 126,
+      "summary": "Hệ thống giáo dục quốc dân VN, NQ 29-NQ/TW, CT GDPT 2018 (TT 32/2018), mục tiêu từng cấp học, nguyên tắc – nội dung – phương pháp – hình thức và kiểm tra đánh giá hoạt động GD.",
+      "total": 125,
       "byDifficulty": {
+        "rat-kho": 17,
         "de": 29,
         "kha": 12,
-        "trung-binh": 60,
-        "rat-kho": 17,
+        "trung-binh": 59,
         "kho": 8
       }
     },
     {
       "id": 4,
       "code": "Chương 4",
-      "title": "Tổ chức hoạt động giáo dục & Công tác GVCN",
-      "shortTitle": "Tổ chức GD & GVCN",
-      "summary": "Chức năng, nhiệm vụ, năng lực của giáo viên chủ nhiệm lớp; tập thể học sinh và phối hợp ba lực lượng giáo dục (nhà trường – gia đình – xã hội).",
-      "total": 56,
+      "title": "Công tác chủ nhiệm lớp ở nhà trường phổ thông",
+      "shortTitle": "Công tác GVCN lớp",
+      "summary": "Chức năng, nhiệm vụ và năng lực của giáo viên chủ nhiệm lớp; tìm hiểu học sinh, xây dựng tập thể học sinh và phối hợp ba lực lượng (nhà trường – gia đình – xã hội).",
+      "total": 63,
       "byDifficulty": {
-        "trung-binh": 23,
-        "de": 13,
-        "rat-kho": 9,
-        "kho": 9,
+        "kho": 10,
+        "trung-binh": 27,
+        "de": 14,
+        "rat-kho": 10,
         "kha": 2
       }
     },
     {
       "id": 5,
       "code": "Chương 5",
-      "title": "Hoạt động dạy học ở nhà trường phổ thông",
-      "shortTitle": "Hoạt động dạy học",
-      "summary": "Bản chất, động lực, logic, quy luật, nguyên tắc, phương pháp, phương tiện và hình thức tổ chức quá trình dạy học ở trường phổ thông.",
+      "title": "Tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông",
+      "shortTitle": "Tổ chức HĐTN, hướng nghiệp",
+      "summary": "Bản chất HĐTN/HN (TT 32/2018), 4 loại hình (SHDC, SHL, chủ đề thường xuyên, CLB), 5 bước thiết kế & 5 hoạt động tổ chức chủ đề, phương pháp và đánh giá kết quả HĐTN.",
       "total": 125,
       "byDifficulty": {
         "de": 43,
@@ -83,11 +83,11 @@
     }
   ],
   "difficultyTotals": {
-    "de": 255,
     "kho": 64,
-    "kha": 71,
+    "de": 255,
     "rat-kho": 107,
-    "trung-binh": 269
+    "trung-binh": 269,
+    "kha": 71
   },
   "realExamIndex": [
     {

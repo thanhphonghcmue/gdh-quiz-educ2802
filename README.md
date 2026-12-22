@@ -16,11 +16,11 @@ Trang web **tĩnh 100%** phục vụ ôn tập và luyện thi trắc nghiệm h
 
 | Chương | Dễ | Trung bình | Khá | Khó | Rất khó | Tổng |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Chương 1: Giáo dục học là một khoa học | 29 | 39 | 11 | 14 | 24 | 117 |
-| Chương 2: Giáo dục và sự phát triển nhân cách | 141 | 101 | 38 | 12 | 50 | 342 |
-| Chương 3: Hoạt động giáo dục ở nhà trường phổ thông | 29 | 60 | 12 | 8 | 17 | 126 |
-| Chương 4: Tổ chức hoạt động giáo dục & GVCN | 13 | 23 | 2 | 9 | 9 | 56 |
-| Chương 5: Hoạt động dạy học ở nhà trường phổ thông | 43 | 46 | 8 | 21 | 7 | 125 |
+| Chương 1: Nhập môn nghề giáo | 29 | 36 | 11 | 13 | 24 | 113 |
+| Chương 2: Những vấn đề chung của Giáo dục học | 140 | 101 | 38 | 12 | 49 | 340 |
+| Chương 3: Hoạt động giáo dục ở nhà trường phổ thông | 29 | 59 | 12 | 8 | 17 | 125 |
+| Chương 4: Công tác chủ nhiệm lớp ở nhà trường phổ thông | 14 | 27 | 2 | 10 | 10 | 63 |
+| Chương 5: Tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông | 43 | 46 | 8 | 21 | 7 | 125 |
 | **Tổng cộng (đã lọc trùng)** | **255** | **269** | **71** | **64** | **107** | **766** |
 
 ## Chạy cục bộ

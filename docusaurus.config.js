@@ -106,16 +106,16 @@ const config = {
           {
             title: 'Cấu trúc học phần EDUC2802',
             items: [
-              { label: 'Chương 1: Giáo dục học là một khoa học', to: '/on-tap?ch=1' },
-              { label: 'Chương 2: Giáo dục và sự phát triển nhân cách', to: '/on-tap?ch=2' },
-              { label: 'Chương 3: Hoạt động giáo dục ở trường phổ thông', to: '/on-tap?ch=3' },
+              { label: 'Chương 1: Nhập môn nghề giáo', to: '/on-tap?ch=1' },
+              { label: 'Chương 2: Những vấn đề chung của Giáo dục học', to: '/on-tap?ch=2' },
+              { label: 'Chương 3: Hoạt động GD ở nhà trường phổ thông', to: '/on-tap?ch=3' },
             ],
           },
           {
             title: 'Tiếp theo & Nguồn dữ liệu',
             items: [
-              { label: 'Chương 4: Tổ chức giáo dục & GVCN', to: '/on-tap?ch=4' },
-              { label: 'Chương 5: Hoạt động dạy học ở trường phổ thông', to: '/on-tap?ch=5' },
+              { label: 'Chương 4: Công tác chủ nhiệm lớp', to: '/on-tap?ch=4' },
+              { label: 'Chương 5: Tổ chức Hoạt động trải nghiệm', to: '/on-tap?ch=5' },
               {
                 label: 'Kho mã nguồn GitHub',
                 href: 'https://github.com/thanhphonghcmue/gdh-quiz-educ2802',
