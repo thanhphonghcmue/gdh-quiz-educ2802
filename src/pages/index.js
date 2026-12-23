@@ -167,8 +167,8 @@ export default function Home() {
             <h2 className="gdh-section-title">Phân bố theo chương và 5 mức độ</h2>
             <p className="gdh-section-sub">
               Gồm <strong>{QUIZ_META.totalOriginalQuestions || 758} câu gốc</strong> đã lọc trùng
-              và <strong>{QUIZ_META.totalAuthoredHardQuestions || 60} câu Khá – Khó – Rất khó</strong>{' '}
-              (tình huống, con số, bẫy luật) soạn thêm bám sát <em>gdh tai lieu 2026 1.pdf</em> &amp;
+              và <strong>{QUIZ_META.totalAuthoredHardQuestions || 100} câu tình huống &amp; nâng cao</strong>{' '}
+              (TB – Khá – Khó – Rất khó) soạn thêm bám sát <em>gdh tai lieu 2026 1.pdf</em> &amp;
               giáo trình HCMUE 2026.
             </p>
           </div>

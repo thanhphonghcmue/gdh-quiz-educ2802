@@ -17,12 +17,12 @@ Trang web **tĩnh 100%** phục vụ ôn tập và luyện thi trắc nghiệm h
 
 | Chương | Dễ | Trung bình | Khá | Khó | Rất khó | Tổng |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Chương 1: Nhập môn nghề giáo | 27 | 35 | 14 | 18 | 26 | 120 |
-| Chương 2: Những vấn đề chung của Giáo dục học | 134 | 86 | 41 | 16 | 48 | 325 |
-| Chương 3: Hoạt động giáo dục ở nhà trường phổ thông | 34 | 74 | 15 | 13 | 28 | 164 |
-| Chương 4: Công tác chủ nhiệm lớp ở nhà trường phổ thông | 13 | 17 | 15 | 15 | 14 | 74 |
-| Chương 5: Tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông | 43 | 45 | 11 | 25 | 11 | 135 |
-| **Tổng cộng (`758` gốc + `60` nâng cao/tình huống)** | **251** | **257** | **96** | **87** | **127** | **818** |
+| Chương 1: Nhập môn nghề giáo | 27 | 35 | 17 | 20 | 28 | 127 |
+| Chương 2: Những vấn đề chung của Giáo dục học | 134 | 86 | 42 | 19 | 50 | 331 |
+| Chương 3: Hoạt động giáo dục ở nhà trường phổ thông | 34 | 74 | 17 | 16 | 30 | 171 |
+| Chương 4: Công tác chủ nhiệm lớp ở nhà trường phổ thông | 13 | 19 | 18 | 18 | 18 | 86 |
+| Chương 5: Tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông | 43 | 45 | 14 | 27 | 14 | 143 |
+| **Tổng cộng (`758` gốc + `100` tình huống/nâng cao)** | **251** | **259** | **108** | **100** | **140** | **858** |
 
 ## Chạy cục bộ
 

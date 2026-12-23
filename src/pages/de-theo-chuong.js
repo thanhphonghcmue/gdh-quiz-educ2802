@@ -28,13 +28,19 @@ import {
 
 const COUNT_CHOICES = [10, 20, 30, 50, 'all'];
 const ALL_DIFF_KEYS = DIFFICULTY_OPTIONS.map((d) => d.key);
+const DIFF_PRESETS = [
+  { key: 'tb-kha-rkho', label: 'TB + Khá + Rất khó', levels: ['trung-binh', 'kha', 'rat-kho'] },
+  { key: 'bo-de', label: 'Bỏ Dễ (TB → Rất khó)', levels: ['trung-binh', 'kha', 'kho', 'rat-kho'] },
+  { key: 'kha-plus', label: 'Khá + Khó + Rất khó', levels: ['kha', 'kho', 'rat-kho'] },
+  { key: 'kho-plus', label: 'Khó + Rất khó', levels: ['kho', 'rat-kho'] },
+];
 
 export default function DeTheoChuongPage() {
   // 'all' = trộn cả 5 chương, 1..5 = từng chương cụ thể
   const [selectedChapter, setSelectedChapter] = useState(1);
   // 'de'|'trung-binh'|'kha'|'kho'|'rat-kho'|'random'|'custom'
   const [selectedDiff, setSelectedDiff] = useState('random');
-  const [customDiffs, setCustomDiffs] = useState([...ALL_DIFF_KEYS]);
+  const [customDiffs, setCustomDiffs] = useState([]);
   const [selectedCount, setSelectedCount] = useState(20);
   const [useTimer, setUseTimer] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -86,11 +92,31 @@ export default function DeTheoChuongPage() {
   }, [quizSession, submitted, remainingSeconds]);
 
   const toggleCustomDiff = (key) => {
-    setSelectedDiff('custom');
+    if (selectedDiff !== 'custom') {
+      const initial =
+        selectedDiff === 'random'
+          ? [key]
+          : selectedDiff === key
+            ? [key]
+            : [selectedDiff, key];
+      setSelectedDiff('custom');
+      setCustomDiffs(initial);
+      return;
+    }
     setCustomDiffs((prev) =>
       prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key]
     );
   };
+
+  const applyPreset = (levels) => {
+    setSelectedDiff('custom');
+    setCustomDiffs([...levels]);
+  };
+
+  const isPresetActive = (levels) =>
+    selectedDiff === 'custom' &&
+    customDiffs.length === levels.length &&
+    levels.every((k) => customDiffs.includes(k));
 
   const startQuiz = (overrideDiff) => {
     const diffToUse = overrideDiff || selectedDiff;
@@ -271,7 +297,7 @@ export default function DeTheoChuongPage() {
             >
               <div className="gdh-sidebar-item-top">
                 <span>{ch.code}</span>
-                <span className="gdh-count-pill">{ch.total}</span>
+                <span className="gdh-count-pill">{ch.total} câu</span>
               </div>
               <div className="gdh-sidebar-item-sub">{ch.shortTitle}</div>
             </button>
@@ -293,12 +319,16 @@ export default function DeTheoChuongPage() {
                 <h1>
                   {isAllChapters
                     ? 'Đề tổng hợp ngẫu nhiên (Chương 1 → Chương 5)'
-                    : `Đề thi ${chapterMeta.code}: ${chapterMeta.title}`}
+                    : `Đề thi ${chapterMeta.code}: ${chapterMeta.title}`}{' '}
+                  <span className="gdh-badge gdh-badge-ch" style={{ verticalAlign: 'middle', fontSize: '0.8rem' }}>
+                    {rawPool.length} câu
+                  </span>
                 </h1>
                 <p>
-                  Chọn 1 mức độ riêng lẻ (Dễ, Trung bình, Khá, Khó, Rất khó), chọn{' '}
-                  <strong>Ngẫu nhiên (trộn cả 5 mức)</strong>, hoặc tự tích chọn nhiều mức độ để
-                  trộn đề từ <strong>{rawPool.length} câu hỏi gốc</strong>.
+                  Hiện có tổng cộng <strong>{rawPool.length} câu hỏi</strong> (gốc &amp; tình huống
+                  sát giáo trình HCMUE 2026). Chọn 1 mức độ riêng lẻ,{' '}
+                  <strong>Trộn ngẫu nhiên cả 5 mức</strong>, hoặc tự chọn nhiều mức độ (ví dụ:{' '}
+                  <em>Trung bình + Khá + Rất khó</em>).
                 </p>
               </div>
 
@@ -348,7 +378,7 @@ export default function DeTheoChuongPage() {
                   <div
                     style={{
                       marginTop: '0.9rem',
-                      padding: '0.85rem 1rem',
+                      padding: '0.95rem 1.05rem',
                       borderRadius: '10px',
                       background:
                         selectedDiff === 'custom'
@@ -362,14 +392,35 @@ export default function DeTheoChuongPage() {
                   >
                     <div
                       style={{
-                        fontSize: '0.82rem',
+                        fontSize: '0.84rem',
                         fontWeight: 700,
                         color: 'var(--gdh-navy-900)',
-                        marginBottom: '0.55rem',
+                        marginBottom: '0.5rem',
                       }}
                     >
-                      Hoặc tự phối trộn các mức độ mong muốn:
+                      Hoặc tự phối trộn các mức độ mong muốn (chọn nhanh hoặc tích từng mức):
                     </div>
+
+                    <div className="gdh-chip-group" style={{ marginBottom: '0.6rem' }}>
+                      {DIFF_PRESETS.map((preset) => {
+                        const presetCnt = preset.levels.reduce(
+                          (acc, k) => acc + (diffCounts[k] || 0),
+                          0
+                        );
+                        const active = isPresetActive(preset.levels);
+                        return (
+                          <button
+                            key={preset.key}
+                            type="button"
+                            className={`gdh-chip ${active ? 'active' : ''}`}
+                            onClick={() => applyPreset(preset.levels)}
+                          >
+                            {preset.label} ({presetCnt} câu)
+                          </button>
+                        );
+                      })}
+                    </div>
+
                     <div className="gdh-chip-group">
                       {DIFFICULTY_OPTIONS.map((d) => {
                         const checked = selectedDiff === 'custom' && customDiffs.includes(d.key);
@@ -391,6 +442,29 @@ export default function DeTheoChuongPage() {
                         );
                       })}
                     </div>
+
+                    {selectedDiff === 'custom' && (
+                      <div
+                        style={{
+                          marginTop: '0.65rem',
+                          fontSize: '0.82rem',
+                          color: customDiffs.length > 0 ? 'var(--gdh-navy-900)' : '#dc2626',
+                          fontWeight: 600,
+                        }}
+                      >
+                        {customDiffs.length > 0 ? (
+                          <>
+                            Đang trộn:{' '}
+                            {ALL_DIFF_KEYS.filter((k) => customDiffs.includes(k))
+                              .map((k) => `${getDifficultyLabel(k)} (${diffCounts[k] || 0})`)
+                              .join(' + ')}{' '}
+                            = <strong>{availablePool.length} câu khả dụng</strong>
+                          </>
+                        ) : (
+                          'Hãy chọn ít nhất 1 mức độ để tạo đề.'
+                        )}
+                      </div>
+                    )}
                   </div>
                 </div>
 
@@ -431,13 +505,13 @@ export default function DeTheoChuongPage() {
                   </label>
                 </div>
 
-                {selectedDiff === 'kha' && availablePool.length > 0 && availablePool.length < 10 && !isAllChapters && (
+                {selectedDiff !== 'random' && availablePool.length > 0 && availablePool.length < 10 && !isAllChapters && (
                   <div className="gdh-notice-strip" style={{ marginBottom: '1rem' }}>
                     <Info size={16} style={{ flexShrink: 0, marginTop: 2 }} />
                     <span>
-                      Trong bộ tài liệu gốc bạn cung cấp, {chapterMeta.code} hiện có đúng{' '}
-                      <strong>{availablePool.length} câu</strong> ở mức Khá. Hệ thống giữ nguyên số
-                      lượng thật và không tự bịa thêm câu hỏi ngoài tài liệu.
+                      Trong phạm vi {chapterMeta.code}, bộ lọc đang chọn hiện có{' '}
+                      <strong>{availablePool.length} câu</strong>. Bạn có thể chọn thêm mức độ khác
+                      để trộn đề đầy hơn.
                     </span>
                   </div>
                 )}

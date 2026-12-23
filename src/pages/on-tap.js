@@ -18,15 +18,23 @@ import {
   CHAPTER_QUESTIONS,
   DIFFICULTY_OPTIONS,
   getChapterMeta,
+  getDifficultyLabel,
   shuffleArray,
 } from '../utils/quizData';
 
 const PAGE_SIZE = 15;
+const DIFF_PRESETS = [
+  { key: 'tb-kha-rkho', label: 'TB + Khá + Rất khó', levels: ['trung-binh', 'kha', 'rat-kho'] },
+  { key: 'bo-de', label: 'Bỏ Dễ', levels: ['trung-binh', 'kha', 'kho', 'rat-kho'] },
+  { key: 'kha-plus', label: 'Khá + Khó + Rất khó', levels: ['kha', 'kho', 'rat-kho'] },
+  { key: 'kho-plus', label: 'Khó + Rất khó', levels: ['kho', 'rat-kho'] },
+];
 
 export default function OnTapPage() {
   const location = useLocation();
   const [activeChapter, setActiveChapter] = useState(1);
-  const [diffFilter, setDiffFilter] = useState('all');
+  // Empty array = tất cả 5 mức độ; ngược lại lọc theo các mức đã chọn
+  const [selectedDiffs, setSelectedDiffs] = useState([]);
   const [searchText, setSearchText] = useState('');
   const [autoExplain, setAutoExplain] = useState(false);
   const [answersMap, setAnswersMap] = useState({});
@@ -42,7 +50,7 @@ export default function OnTapPage() {
     const chParam = Number(params.get('ch'));
     if (chParam >= 1 && chParam <= 5) {
       setActiveChapter(chParam);
-      setDiffFilter('all');
+      setSelectedDiffs([]);
       setSearchText('');
       setOrderIds(null);
       setPage(1);
@@ -54,8 +62,8 @@ export default function OnTapPage() {
 
   const filteredQuestions = useMemo(() => {
     let list = rawQuestions;
-    if (diffFilter !== 'all') {
-      list = list.filter((q) => q.difficulty === diffFilter);
+    if (selectedDiffs.length > 0) {
+      list = list.filter((q) => selectedDiffs.includes(q.difficulty));
     }
     if (wrongOnlyFilter === 'wrong') {
       list = list.filter((q) => (wrongCounts[q.id] || 0) >= 1);
@@ -86,7 +94,7 @@ export default function OnTapPage() {
       );
     }
     return list;
-  }, [rawQuestions, diffFilter, wrongOnlyFilter, wrongCounts, searchText, orderIds]);
+  }, [rawQuestions, selectedDiffs, wrongOnlyFilter, wrongCounts, searchText, orderIds]);
 
   const totalPages = Math.max(1, Math.ceil(filteredQuestions.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -116,7 +124,7 @@ export default function OnTapPage() {
 
   const handleSelectChapter = (chId) => {
     setActiveChapter(chId);
-    setDiffFilter('all');
+    setSelectedDiffs([]);
     setWrongOnlyFilter('all');
     setSearchText('');
     setOrderIds(null);
@@ -124,6 +132,21 @@ export default function OnTapPage() {
     setMobileMenuOpen(false);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+
+  const toggleDiff = (key) => {
+    setSelectedDiffs((prev) =>
+      prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key]
+    );
+    setPage(1);
+  };
+
+  const applyPreset = (levels) => {
+    setSelectedDiffs([...levels]);
+    setPage(1);
+  };
+
+  const isPresetActive = (levels) =>
+    selectedDiffs.length === levels.length && levels.every((k) => selectedDiffs.includes(k));
 
   const handlePick = (qId, optKey) => {
     const qObj = rawQuestions.find((x) => x.id === qId);
@@ -144,7 +167,7 @@ export default function OnTapPage() {
       return next;
     });
     setWrongOnlyFilter(minMiss >= 2 ? 'repeat' : 'wrong');
-    setDiffFilter('all');
+    setSelectedDiffs([]);
     setOrderIds(shuffleArray(targetIds));
     setPage(1);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -192,7 +215,10 @@ export default function OnTapPage() {
 
       <div className="gdh-shell">
         <aside className={`gdh-sidebar ${mobileMenuOpen ? 'mobile-open' : ''}`}>
-          <div className="gdh-sidebar-heading">Ôn theo từng chương</div>
+          <div className="gdh-sidebar-heading" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <span>Ôn theo từng chương</span>
+            <span className="gdh-count-pill">{QUIZ_META.totalUniqueQuestions}</span>
+          </div>
           {QUIZ_META.chapters.map((ch) => (
             <button
               key={ch.id}
@@ -202,7 +228,7 @@ export default function OnTapPage() {
             >
               <div className="gdh-sidebar-item-top">
                 <span>{ch.code}</span>
-                <span className="gdh-count-pill">{ch.total}</span>
+                <span className="gdh-count-pill">{ch.total} câu</span>
               </div>
               <div className="gdh-sidebar-item-sub">{ch.shortTitle}</div>
             </button>
@@ -262,19 +288,22 @@ export default function OnTapPage() {
 
           <div className="gdh-page-header">
             <h1>
-              {chapterMeta.code}: {chapterMeta.title}
+              {chapterMeta.code}: {chapterMeta.title}{' '}
+              <span className="gdh-badge gdh-badge-ch" style={{ verticalAlign: 'middle', fontSize: '0.8rem' }}>
+                {chapterMeta.total} câu
+              </span>
             </h1>
             <p>{chapterMeta.summary}</p>
           </div>
 
           <div className="gdh-toolbar">
-            <div className="gdh-toolbar-row">
+            <div className="gdh-toolbar-row" style={{ flexDirection: 'column', alignItems: 'stretch', gap: '0.5rem' }}>
               <div className="gdh-chip-group">
                 <button
                   type="button"
-                  className={`gdh-chip ${diffFilter === 'all' ? 'active' : ''}`}
+                  className={`gdh-chip ${selectedDiffs.length === 0 ? 'active' : ''}`}
                   onClick={() => {
-                    setDiffFilter('all');
+                    setSelectedDiffs([]);
                     setPage(1);
                   }}
                 >
@@ -282,17 +311,39 @@ export default function OnTapPage() {
                 </button>
                 {DIFFICULTY_OPTIONS.map((d) => {
                   const cnt = chapterMeta.byDifficulty?.[d.key] || 0;
+                  const active = selectedDiffs.includes(d.key);
                   return (
                     <button
                       key={d.key}
                       type="button"
-                      className={`gdh-chip ${diffFilter === d.key ? 'active' : ''}`}
-                      onClick={() => {
-                        setDiffFilter(d.key);
-                        setPage(1);
-                      }}
+                      className={`gdh-chip ${active ? 'active' : ''}`}
+                      onClick={() => toggleDiff(d.key)}
                     >
+                      {active ? '✓ ' : '+ '}
                       {d.label} ({cnt})
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="gdh-chip-group">
+                <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--gdh-text-subtle)', marginRight: 2 }}>
+                  Trộn nhanh:
+                </span>
+                {DIFF_PRESETS.map((preset) => {
+                  const presetCnt = preset.levels.reduce(
+                    (acc, k) => acc + (chapterMeta.byDifficulty?.[k] || 0),
+                    0
+                  );
+                  return (
+                    <button
+                      key={preset.key}
+                      type="button"
+                      className={`gdh-chip ${isPresetActive(preset.levels) ? 'active' : ''}`}
+                      style={{ fontSize: '0.78rem', padding: '0.28rem 0.65rem' }}
+                      onClick={() => applyPreset(preset.levels)}
+                    >
+                      {preset.label} ({presetCnt})
                     </button>
                   );
                 })}
@@ -389,7 +440,15 @@ export default function OnTapPage() {
               >
                 Hiển thị câu {(safePage - 1) * PAGE_SIZE + 1}–
                 {(safePage - 1) * PAGE_SIZE + visibleQuestions.length} trong tổng số{' '}
-                <strong>{filteredQuestions.length}</strong> câu hỏi.
+                <strong>{filteredQuestions.length}</strong> câu hỏi
+                {selectedDiffs.length > 0 && (
+                  <>
+                    {' '}
+                    (đã chọn: <strong>{selectedDiffs.map(getDifficultyLabel).join(' + ')}</strong>{' '}
+                    trên tổng {chapterMeta.total} câu của {chapterMeta.code})
+                  </>
+                )}
+                .
               </div>
 
               {visibleQuestions.map((q, idx) => (
