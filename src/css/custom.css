@@ -1691,3 +1691,208 @@ body {
     font-size: 1.15rem;
   }
 }
+
+
+/* ===== 5th Wide Mode Card & Source Resources Page (/tai-lieu) ===== */
+.gdh-mode-card-wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.25rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border-color: #bfdbfe;
+}
+
+.gdh-mode-card-wide .gdh-mode-icon {
+  margin-bottom: 0;
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.gdh-mode-card-wide .gdh-mode-card-body {
+  flex: 1;
+}
+
+.gdh-mode-card-wide .gdh-mode-card-body p {
+  margin-bottom: 0;
+}
+
+.gdh-mode-card-wide .gdh-mode-link {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.gdh-drive-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+  border: 1.5px solid #bfdbfe;
+  border-radius: 12px;
+  padding: 1.15rem 1.35rem;
+}
+
+.gdh-drive-banner-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--gdh-navy-900);
+  margin-bottom: 0.3rem;
+}
+
+.gdh-drive-banner-sub {
+  font-size: 0.85rem;
+  color: var(--gdh-text-muted);
+  line-height: 1.5;
+}
+
+.gdh-resource-section {
+  margin-top: 1.75rem;
+}
+
+.gdh-resource-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--gdh-border);
+}
+
+.gdh-resource-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.15rem;
+  color: var(--gdh-navy-950);
+  margin: 0;
+}
+
+.gdh-resource-section-sub {
+  font-size: 0.84rem;
+  color: var(--gdh-text-subtle);
+  margin-top: 0.2rem;
+}
+
+.gdh-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.gdh-resource-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid var(--gdh-border);
+  border-radius: 12px;
+  padding: 1.05rem 1.15rem;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.gdh-resource-card:hover {
+  border-color: var(--gdh-navy-600);
+  box-shadow: 0 10px 22px rgba(15, 37, 71, 0.08);
+  transform: translateY(-2px);
+}
+
+.gdh-resource-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.gdh-ext-badge {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+}
+
+.gdh-ext-pdf {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.gdh-ext-doc {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.gdh-ext-other {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.gdh-resource-size {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.76rem;
+  color: var(--gdh-text-subtle);
+}
+
+.gdh-resource-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--gdh-navy-950);
+  line-height: 1.38;
+  margin-bottom: 0.22rem;
+}
+
+.gdh-resource-filename {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.74rem;
+  color: var(--gdh-text-subtle);
+  word-break: break-word;
+  margin-bottom: 0.5rem;
+}
+
+.gdh-resource-desc {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--gdh-text-muted);
+  margin: 0 0 0.85rem;
+  flex: 1;
+}
+
+.gdh-resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--gdh-navy-700);
+}
+
+@media (max-width: 768px) {
+  .gdh-mode-card-wide {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gdh-drive-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .gdh-resource-section-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gdh-resource-grid {
+    grid-template-columns: 1fr;
+  }
+}

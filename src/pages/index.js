@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   GraduationCap,
   Zap,
+  FolderOpen,
 } from 'lucide-react';
 import { QUIZ_META, DIFFICULTY_OPTIONS } from '../utils/quizData';
 
@@ -31,7 +32,7 @@ export default function Home() {
             <p className="gdh-hero-desc">
               Gồm <strong>{QUIZ_META.totalOriginalQuestions || 758} câu hỏi gốc</strong> trích từ
               các bộ tài liệu trong thư mục học phần và{' '}
-              <strong>+{QUIZ_META.totalAuthoredHardQuestions || 60} câu Khá – Khó – Rất khó</strong>{' '}
+              <strong>+{QUIZ_META.totalAuthoredHardQuestions || 100} câu tình huống &amp; nâng cao</strong>{' '}
               (tình huống sư phạm, con số, bẫy luật) soạn bám sát <em>gdh tai lieu 2026 1.pdf</em>{' '}
               và giáo trình HCMUE 2026. Tất cả đều là trắc nghiệm 1 đáp án (A, B, C, D) kèm lời
               giải thích đúng/sai có thể bật/tắt.
@@ -49,6 +50,9 @@ export default function Home() {
               <Link className="gdh-btn gdh-btn-secondary" to="/flashcard">
                 <Zap size={17} /> Flashcard 38 trang
               </Link>
+              <Link className="gdh-btn gdh-btn-secondary" to="/tai-lieu">
+                <FolderOpen size={17} /> Tài liệu nguồn (Drive)
+              </Link>
             </div>
           </div>
 
@@ -58,7 +62,7 @@ export default function Home() {
                 <div className="gdh-stat-value">{QUIZ_META.totalUniqueQuestions}</div>
                 <div className="gdh-stat-label">
                   Tổng câu hỏi ({QUIZ_META.totalOriginalQuestions || 758} gốc +{' '}
-                  {QUIZ_META.totalAuthoredHardQuestions || 60} nâng cao)
+                  {QUIZ_META.totalAuthoredHardQuestions || 100} nâng cao)
                 </div>
               </div>
               <div className="gdh-stat-tile">
@@ -90,7 +94,7 @@ export default function Home() {
       <main>
         <section className="gdh-section">
           <div className="gdh-section-header">
-            <div className="gdh-section-eyebrow">4 phân hệ chính</div>
+            <div className="gdh-section-eyebrow">5 phân hệ chính</div>
             <h2 className="gdh-section-title">Chọn chế độ luyện tập phù hợp</h2>
             <p className="gdh-section-sub">
               Cấu trúc thanh điều hướng và trải nghiệm đọc kế thừa phong cách tài liệu học thuật
@@ -156,6 +160,24 @@ export default function Home() {
               </p>
               <span className="gdh-mode-link">
                 Mở bộ Flashcard <ArrowRight size={15} />
+              </span>
+            </Link>
+
+            <Link className="gdh-mode-card gdh-mode-card-wide" to="/tai-lieu">
+              <div className="gdh-mode-icon">
+                <FolderOpen size={22} />
+              </div>
+              <div className="gdh-mode-card-body">
+                <h3>5. Tài liệu nguồn (Google Drive — Chỉ xem)</h3>
+                <p>
+                  Trọn bộ <strong>18 file tài liệu gốc</strong> (giáo trình HCMUE 2026, tài liệu
+                  chuyên sâu 38 trang, bộ 7 đề thi thật 2026 &amp; các file câu hỏi trắc nghiệm) chia
+                  sẵn 3 thư mục trên Google Drive. Ai có đường link đều mở xem hoặc tải xuống được,{' '}
+                  <strong>không được chỉnh sửa</strong>.
+                </p>
+              </div>
+              <span className="gdh-mode-link">
+                Mở kho tài liệu nguồn <ArrowRight size={15} />
               </span>
             </Link>
           </div>
