@@ -170,10 +170,10 @@ export default function Home() {
               <div className="gdh-mode-card-body">
                 <h3>5. Tài liệu nguồn (Google Drive — Chỉ xem)</h3>
                 <p>
-                  Trọn bộ <strong>18 file tài liệu gốc</strong> (giáo trình HCMUE 2026, tài liệu
-                  chuyên sâu 38 trang, bộ 7 đề thi thật 2026 &amp; các file câu hỏi trắc nghiệm) chia
-                  sẵn 3 thư mục trên Google Drive. Ai có đường link đều mở xem hoặc tải xuống được,{' '}
-                  <strong>không được chỉnh sửa</strong>.
+                  Trọn bộ <strong>19 file tài liệu gốc &amp; sơ đồ tư duy</strong> (giáo trình HCMUE
+                  2026, tài liệu chuyên sâu 38 trang + 7 trang SĐTD phân màu, bộ 7 đề thi thật 2026
+                  &amp; các file câu hỏi trắc nghiệm) chia sẵn 3 thư mục trên Google Drive. Ai có
+                  đường link đều mở xem hoặc tải xuống được, <strong>không được chỉnh sửa</strong>.
                 </p>
               </div>
               <span className="gdh-mode-link">

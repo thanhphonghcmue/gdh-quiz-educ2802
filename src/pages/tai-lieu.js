@@ -59,7 +59,7 @@ export default function TaiLieuNguonPage() {
   return (
     <Layout
       title="Tài liệu nguồn (Google Drive)"
-      description="Kho 18 tài liệu ôn tập, giáo trình, bộ đề thi thật và ngân hàng câu hỏi trắc nghiệm môn Giáo dục học (EDUC2802 — HCMUE) trên Google Drive ở chế độ chỉ xem."
+      description="Kho 19 tài liệu ôn tập, giáo trình, sơ đồ tư duy phân màu, bộ đề thi thật và ngân hàng câu hỏi trắc nghiệm môn Giáo dục học (EDUC2802 — HCMUE) trên Google Drive ở chế độ chỉ xem."
     >
       <div className="gdh-mobile-bar">
         <span style={{ fontWeight: 700, fontSize: '0.88rem', color: 'var(--gdh-navy-900)' }}>
