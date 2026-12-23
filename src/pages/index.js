@@ -150,9 +150,9 @@ export default function Home() {
               </div>
               <h3>4. Flashcard Con số &amp; Từ khóa</h3>
               <p>
-                <strong>80 thẻ lật 3D</strong> trích từ tài liệu chuyên sâu 38 trang: con số vàng,
-                trích dẫn kinh điển, 10 cặp khái niệm dễ nhầm &amp; từ khóa theo từng chuyên đề
-                Chương 1–5 (lọc thẻ chưa thuộc để ôn lại nhanh).
+                <strong>154 thẻ lật 3D</strong> trích đầy đủ từ tài liệu chuyên sâu 38 trang: con số
+                vàng, trích dẫn kinh điển, 20 cặp khái niệm dễ nhầm &amp; 100 từ khóa theo 10
+                chuyên đề Chương 1–5 (lọc thẻ chưa thuộc để ôn lại nhanh).
               </p>
               <span className="gdh-mode-link">
                 Mở bộ Flashcard <ArrowRight size={15} />

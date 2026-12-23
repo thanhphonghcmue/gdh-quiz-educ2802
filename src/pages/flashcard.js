@@ -173,7 +173,7 @@ export default function FlashcardPage() {
   return (
     <Layout
       title="Flashcard Con số & Từ khóa"
-      description="80 thẻ flashcard lật 3D tổng hợp con số vàng, trích dẫn, cặp khái niệm dễ nhầm từ Tài liệu chuyên sâu 38 trang môn Giáo dục học (EDUC2802)."
+      description="154 thẻ flashcard lật 3D tổng hợp đầy đủ 38 trang Tài liệu chuyên sâu môn Giáo dục học (EDUC2802): con số vàng, trích dẫn, 20 cặp khái niệm dễ nhầm và từ khóa trọng tâm."
     >
       <div className="gdh-mobile-bar">
         <span style={{ fontWeight: 700, fontSize: '0.88rem', color: 'var(--gdh-navy-900)' }}>
@@ -276,11 +276,11 @@ export default function FlashcardPage() {
           <div className="gdh-page-header">
             <h1>Flashcard Con số &amp; Cụm từ khóa — {activeChapterTitle}</h1>
             <p>
-              Trích trực tiếp từ{' '}
-              <strong>Tai_lieu_ly_thuyet_GDH_ban_chuyen_sau_35_40_trang.pdf</strong> (Bảng Con số
-              vàng, Trích dẫn kinh điển, 10 cặp khái niệm dễ nhầm &amp; 22 dấu hiệu tình huống).
-              Nhấn thẻ hoặc phím <code>Space</code> để lật; phím <code>←</code> / <code>→</code> để
-              chuyển thẻ.
+              Trích đầy đủ từ{' '}
+              <strong>Tai_lieu_ly_thuyet_GDH_ban_chuyen_sau_35_40_trang.pdf</strong> (154 thẻ bao
+              quát toàn bộ 5 chương: 34 con số vàng, 20 cặp khái niệm dễ nhầm &amp; 100 từ khóa /
+              trích dẫn theo 10 chuyên đề). Nhấn thẻ hoặc phím <code>Space</code> để lật; phím{' '}
+              <code>←</code> / <code>→</code> để chuyển thẻ.
             </p>
           </div>
 

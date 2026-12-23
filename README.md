@@ -6,12 +6,12 @@ Trang web **tĩnh 100%** phục vụ ôn tập và luyện thi trắc nghiệm h
 - **Một đáp án duy nhất:** Tất cả câu hỏi đều theo định dạng trắc nghiệm A, B, C, D (chọn 1 đáp án đúng).
 - **Nguồn câu hỏi nguyên bản:** 100% câu hỏi được trích xuất từ bộ tài liệu và đề thi trong thư mục học phần.
 
-## 3 phân hệ chính
+## 4 phân hệ chính
 
 1. **Ôn theo từng chương (`/on-tap`)**: Học Chương 1 → Chương 5, kiểm tra ngay khi chọn đáp án, lọc theo độ khó, tìm kiếm từ khóa, xáo trộn và tùy chọn mở lời giải thích Đúng / Sai dưới mỗi câu.
 2. **Đề thi theo từng chương (`/de-theo-chuong`)**: Chọn chương (1–5), chọn mức độ (**Dễ, Trung bình, Khá, Khó, Rất khó** hoặc **Ngẫu nhiên**), chọn số câu (10 / 20 / 30 / Tất cả), đồng hồ đếm ngược, chấm điểm thang 10.
-3. **Đề thi thật (`/de-thi-that`)**: **Chỉ lấy đúng 7 bộ đề gốc từ `gdh tai lieu 2026 1.pdf`** (`Đề 1A`, `Đề 1B`, `Đề 2`, `Đề 4`, `Bản 38 câu/40c`, `Đề C3`, `Đề C5`), kèm riêng **Đề thi thử nâng cao 2026 (50 câu: 26 Rất khó + 24 Khó)** và **Đề trộn ngẫu nhiên 50 câu** theo đúng biểu mẫu thi kết thúc học phần `EDUC2802`.
-4. **Flashcard (`/flashcard`)**: **80 thẻ lật 3D** trích từ **Tài liệu chuyên sâu 38 trang** (con số vàng, trích dẫn, cụm từ khóa & 10 cặp khái niệm dễ nhầm theo từng chuyên đề Chương 1–5, hỗ trợ đánh dấu Đã thuộc / Chưa thuộc & xem dạng bảng tra nhanh).
+3. **Đề thi thật (`/de-thi-that`)**: **Chỉ lấy đúng 7 bộ đề gốc từ `gdh tai lieu 2026 1.pdf`** (`Đề 1A`, `Đề 1B`, `Đề 2`, `Đề 4`, `Bản 38 câu/40c`, `Đề C3`, `Đề C5`), kèm riêng **Đề thi thử nâng cao 2026 (50 câu: 26 Rất khó + 24 Khó)** & **Đề trộn ngẫu nhiên 50 câu** theo đúng biểu mẫu thi kết thúc học phần `EDUC2802`.
+4. **Flashcard (`/flashcard`)**: **154 thẻ lật 3D** trích đầy đủ từ **Tài liệu chuyên sâu 38 trang** (`Ch1: 32 · Ch2: 30 · Ch3: 32 · Ch4: 28 · Ch5: 32` — gồm 34 con số vàng, 20 cặp khái niệm dễ nhầm & 100 từ khóa/trích dẫn theo 10 chuyên đề, hỗ trợ đánh dấu Đã thuộc / Chưa thuộc & xem dạng bảng tra nhanh).
 
 ## Thống kê ngân hàng câu hỏi
 

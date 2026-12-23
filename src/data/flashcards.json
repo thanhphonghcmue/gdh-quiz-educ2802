@@ -155,9 +155,9 @@
     "topic": "1.2 Luật GD 2019 & TT 20/2018",
     "type": "number",
     "front": "Chuẩn nghề nghiệp GVPT theo Thông tư 20/2018/TT-BGDĐT gồm mấy tiêu chuẩn, mấy tiêu chí?",
-    "highlight": "5 TC · 15 tiêu chí (2–5–3–2–3)",
-    "back": "5 tiêu chuẩn, 15 tiêu chí:\n• TC1 Phẩm chất nhà giáo (2): Đạo đức, Phong cách\n• TC2 Phát triển CM, NV (5)\n• TC3 Xây dựng môi trường GD (3)\n• TC4 Quan hệ nhà trường–GĐ–XH (2)\n• TC5 Ngoại ngữ, CNTT, thiết bị (3).\n(Lưu ý: tài liệu gốc tr.36 ghi 2-5-3-3-2; nguyên văn TT 20/2018 là TC1:2, TC2:5, TC3:3, TC4:2, TC5:3 = 15 tiêu chí!)",
-    "page": "tr.36"
+    "highlight": "5 TC · 15 tiêu chí (2–5–3–3–2)",
+    "back": "5 tiêu chuẩn, 15 tiêu chí (đánh số liên tục 1 → 15):\n• TC1 Phẩm chất nhà giáo (2): Đạo đức, Phong cách\n• TC2 Phát triển CM, NV (5): tự PT CM, xây dựng KH, sử dụng PP, KTĐG, tư vấn hỗ trợ HS\n• TC3 Xây dựng MTGD (3): văn hóa, dân chủ, an toàn/chống BLHĐ\n• TC4 Quan hệ NT–GĐ–XH (3): hợp tác CMHS, phối hợp DH, phối hợp GD đạo đức\n• TC5 Ngoại ngữ/tiếng DT, CNTT, thiết bị (2)",
+    "page": "tr.8, tr.36"
   },
   {
     "id": "fc-1-17",
@@ -797,6 +797,746 @@
     "front": "3 nguyên tắc kiểm tra, đánh giá phát triển PC, NL trong HĐTN (hay hỏi Đề 4 Q14)?",
     "highlight": "Linh hoạt · Phát triển · Bao quát",
     "back": "(1) Tính linh hoạt · (2) Tính phát triển · (3) Tính bao quát (toàn diện). Đề 4 Q14 loại “Tính gắn với thực tiễn”.",
+    "page": "tr.32"
+  },
+  {
+    "id": "fc-1-19",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "Tại sao giáo viên được gọi là “dấu nối” giữa nền văn hóa xã hội và thế hệ trẻ?",
+    "highlight": "Dấu nối nền văn hóa",
+    "back": "Vì nền văn hóa nhân loại/dân tộc chỉ được bảo tồn và phát triển qua sự lĩnh hội & sáng tạo của thế hệ trẻ thông qua phương thức giáo dục nhà trường do GV trực tiếp đảm nhiệm.",
+    "page": "tr.4"
+  },
+  {
+    "id": "fc-1-20",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "Vai trò của Hội nghị TW 2 khóa VIII đối với đội ngũ giáo viên là gì?",
+    "highlight": "Giữ vai trò quyết định chất lượng",
+    "back": "Khẳng định: “Đội ngũ giáo viên giữ vai trò quyết định chất lượng giáo dục.” (Ngoài ra đối với xã hội, GV là lực lượng TRỰC TIẾP giáo dục thế hệ trẻ.)",
+    "page": "tr.5"
+  },
+  {
+    "id": "fc-1-21",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "Mục đích cao nhất của hoạt động sư phạm là gì?",
+    "highlight": "Phát triển toàn diện nhân cách",
+    "back": "Giáo dục, hình thành và phát triển toàn diện nhân cách người học (không chỉ truyền thụ kiến thức đơn thuần hay quản lí hành chính).",
+    "page": "tr.4, tr.6"
+  },
+  {
+    "id": "fc-1-22",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "Thời gian và không gian hoạt động sư phạm của người giáo viên gồm những phần nào?",
+    "highlight": "Trong & ngoài quy chế / lớp / trường",
+    "back": "• Thời gian: cả trong quy chế VÀ ngoài quy chế.\n• Không gian: trong lớp & ngoài lớp; trong trường & ngoài trường (tức trong và ngoài cơ sở giáo dục).",
+    "page": "tr.6"
+  },
+  {
+    "id": "fc-1-23",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "Trong giáo dục, người ta có thể chấp nhận “phế phẩm” không? Vì sao?",
+    "highlight": "Không chấp nhận phế phẩm",
+    "back": "Không — vì “sản phẩm” là nhân cách con người sống động; sai lầm trong giáo dục dẫn đến hậu quả nặng nề và khó sửa chữa nhất (phải mất nhiều năm mới thấy kết quả).",
+    "page": "tr.6"
+  },
+  {
+    "id": "fc-1-24",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "4 công cụ của hoạt động sư phạm là gì? Cái nào quan trọng nhất?",
+    "highlight": "Nhân cách GV (quan trọng nhất)",
+    "back": "(1) Nhân cách người giáo viên (chủ yếu, quan trọng nhất) · (2) Hệ thống tri thức, kĩ năng, kĩ xảo · (3) Các dạng hoạt động & giao lưu · (4) Phương tiện dạy học & giáo dục. (KHÔNG có “hệ thống KTĐG”.)",
+    "page": "tr.6"
+  },
+  {
+    "id": "fc-1-25",
+    "chapter": 1,
+    "topic": "1.1 Hoạt động sư phạm & Trích dẫn",
+    "type": "keyword",
+    "front": "Môi trường sư phạm là gì?",
+    "highlight": "Không gian chuẩn mực sư phạm",
+    "back": "Là không gian, hoàn cảnh, phương tiện đáp ứng những yêu cầu chuẩn mực sư phạm (đảm bảo an toàn, lành mạnh, tích cực để HS học tập và rèn luyện).",
+    "page": "tr.6"
+  },
+  {
+    "id": "fc-1-26",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "Nhiệm vụ của GV trung học (Điều lệ 2020) có điểm nào dễ bị tráo chữ trong đề?",
+    "highlight": "Dạy học, GD · Trách nhiệm · Ngành GD",
+    "back": "• Đổi mới phương pháp “DẠY HỌC, GIÁO DỤC” (bẫy: “dự giờ”)\n• Nêu cao tinh thần “TRÁCH NHIỆM” (bẫy: “xung kích”)\n• Chấp hành quy định của “NGÀNH GD, quyết định Hiệu trưởng” (bẫy: “nhà nước”).",
+    "page": "tr.6"
+  },
+  {
+    "id": "fc-1-27",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "3 nhóm phẩm chất nhân cách của người giáo viên phổ thông (GT tr.10)?",
+    "highlight": "Thế giới quan · Tình cảm · Đặc thù",
+    "back": "(1) Thế giới quan khoa học, lập trường chính trị vững vàng · (2) Tình cảm trong sáng, cao thượng (yêu người, yêu nghề, yêu HS) · (3) Phẩm chất đặc thù: gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học.",
+    "page": "tr.7"
+  },
+  {
+    "id": "fc-1-28",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "5 thành tố của nhóm năng lực “Tìm hiểu và nắm vững đặc điểm học sinh” (GT tr.10)?",
+    "highlight": "Nội dung · Cách thức · KH · Thu thập · Tác động",
+    "back": "(1) Xác định nội dung tìm hiểu HS & tập thể · (2) Xác định cách thức tìm hiểu · (3) Lập kế hoạch cụ thể · (4) Thu thập & xử lí thông tin · (5) Vận dụng PP tác động phù hợp. (Đề thi thử 3 loại “Xác định mục tiêu tìm hiểu HS”!)",
+    "page": "tr.7"
+  },
+  {
+    "id": "fc-1-29",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "3 thành tố nhóm “Tổ chức dạy học & GD” vs 4 thành tố nhóm “NCKH SP ứng dụng”?",
+    "highlight": "3 (Tổ chức) vs 4 (NCKH)",
+    "back": "• Tổ chức DH & GD: Thiết kế KH → Tổ chức HĐ → Đánh giá KQ.\n• NCKH SP ứng dụng: Phát hiện vấn đề → Lập đề cương/KH → Tổ chức nghiên cứu → Trình bày, công bố, đánh giá KQ.",
+    "page": "tr.7"
+  },
+  {
+    "id": "fc-1-30",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "3 thành tố nhóm năng lực “Hoạt động xã hội” của GVPT (GT tr.10)?",
+    "highlight": "Phối hợp · Giao tiếp/tham vấn · Xử lí TH",
+    "back": "(1) Phối hợp các lực lượng giáo dục · (2) Giao tiếp, tham vấn, tư vấn, hỗ trợ trong các quan hệ XH · (3) Xử lí tình huống giáo dục. (KHÔNG gồm “Tự bồi dưỡng chuyên môn” — thuộc nhóm 5!)",
+    "page": "tr.7"
+  },
+  {
+    "id": "fc-1-31",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "Tiêu chí số 6, 7, 10 trong TT 20/2018 thuộc Tiêu chuẩn mấy?",
+    "highlight": "TC 6,7 → TC2 · TC 10 → TC3",
+    "back": "• Tiêu chí 6 (Kiểm tra, đánh giá PC, NL) & Tiêu chí 7 (Tư vấn, hỗ trợ HS) → thuộc Tiêu chuẩn 2 (Phát triển CM, NV).\n• Tiêu chí 10 (Trường học an toàn, phòng chống BLHĐ) → thuộc Tiêu chuẩn 3.",
+    "page": "tr.8"
+  },
+  {
+    "id": "fc-1-32",
+    "chapter": 1,
+    "topic": "1.2 Luật GD 2019 & TT 20/2018",
+    "type": "keyword",
+    "front": "Phân biệt các công cụ Google hay gặp ở mục học liệu số & CNTT hỗ trợ GV (GT tr.14)?",
+    "highlight": "Forms · Classroom · Drive · Calendar",
+    "back": "• Google Forms: tạo đề kiểm tra / khảo sát.\n• Google Classroom: quản lí lớp học trực tuyến.\n• Google Drive: lưu trữ, chia sẻ học liệu.\n• Google Calendar: quản lí lịch dạy, lịch công tác.",
+    "page": "tr.8"
+  },
+  {
+    "id": "fc-2-18",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "pair",
+    "front": "Phân biệt 3 khái niệm: CON NGƯỜI vs CÁ NHÂN vs NHÂN CÁCH",
+    "highlight": "Loài · Đơn lẻ · Phẩm chất XH",
+    "back": "• Con người: thực thể sinh vật – xã hội có ý thức.\n• Cá nhân: một con người cụ thể, đơn lẻ trong cộng đồng.\n• Nhân cách: tổ hợp thuộc tính tâm lí, phẩm chất & năng lực mang giá trị xã hội của cá nhân.",
+    "page": "tr.10"
+  },
+  {
+    "id": "fc-2-19",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "keyword",
+    "front": "Điền vào định nghĩa GD: “Giáo dục là hoạt động _____ và _____ kinh nghiệm xã hội từ thế hệ trước cho thế hệ sau”",
+    "highlight": "truyền thụ và lĩnh hội",
+    "back": "“truyền thụ và lĩnh hội” kinh nghiệm xã hội nhằm chuẩn bị cho thế hệ sau tham gia lao động sản xuất và đời sống xã hội. (Bẫy hay tráo thành “tri thức” thay vì “kinh nghiệm”.)",
+    "page": "tr.10"
+  },
+  {
+    "id": "fc-2-20",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "keyword",
+    "front": "Vì sao nói giáo dục là một hiện tượng xã hội TẤT YẾU?",
+    "highlight": "Loài người thành loài người",
+    "back": "Vì giáo dục là cơ chế di truyền xã hội giúp “loài người trở thành loài người đúng nghĩa”, bảo tồn kinh nghiệm và duy trì sự tồn tại, phát triển liên tục của xã hội.",
+    "page": "tr.10"
+  },
+  {
+    "id": "fc-2-21",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "keyword",
+    "front": "Phân biệt “Thế kỉ XX” và “Thế kỉ XXI” về nguồn vốn trong Đề 40c?",
+    "highlight": "XX: nhân lực · XXI: con người",
+    "back": "• Thế kỉ XX: thời đại của NGUỒN NHÂN LỰC.\n• Thế kỉ XXI: thời đại của NGUỒN VỐN CON NGƯỜI (nguồn vốn quan trọng nhất cạnh tài nguyên, sản xuất, KH–CN).",
+    "page": "tr.11"
+  },
+  {
+    "id": "fc-2-22",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "keyword",
+    "front": "Hoàn thành Điều 3 Luật GD 2019: “Nền GD VN là nền GD XHCN có tính nhân dân, _____, khoa học, hiện đại…”",
+    "highlight": "dân tộc · Mác–Lênin · Tư tưởng HCM",
+    "back": "“có tính nhân dân, DÂN TỘC, khoa học, hiện đại, lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng.”",
+    "page": "tr.12"
+  },
+  {
+    "id": "fc-2-23",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "keyword",
+    "front": "Đại hội Đảng khóa VII (1991) khẳng định phát triển giáo dục là gì?",
+    "highlight": "Quốc sách hàng đầu",
+    "back": "Phát triển giáo dục là “QUỐC SÁCH HÀNG ĐẦU”; đầu tư cho giáo dục là đầu tư cho sự phát triển bền vững nhất.",
+    "page": "tr.12"
+  },
+  {
+    "id": "fc-2-24",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "keyword",
+    "front": "Giáo dục XHCN góp phần làm cấu trúc xã hội trở nên thuần nhất hơn bằng cách xóa bỏ điều gì?",
+    "highlight": "Phân chia giai cấp",
+    "back": "Xóa bỏ sự PHÂN CHIA GIAI CẤP (tạo cơ hội học tập bình đẳng cho mọi tầng lớp nhân dân).",
+    "page": "tr.12"
+  },
+  {
+    "id": "fc-2-25",
+    "chapter": 2,
+    "topic": "2.1 Tính chất & Chức năng xã hội",
+    "type": "pair",
+    "front": "Vai trò của GD đối với thể chất & người khuyết tật (GT tr.21)?",
+    "highlight": "Khắc phục khiếm khuyết cơ thể",
+    "back": "Rèn luyện giác quan – vận động; phát hiện tư chất phát huy thành năng lực; tìm cách KHẮC PHỤC KHIẾM KHUYẾT cơ thể (phục hồi chức năng, dùng công cụ hỗ trợ) để hạn chế khó khăn của người khuyết tật.",
+    "page": "tr.12"
+  },
+  {
+    "id": "fc-2-26",
+    "chapter": 2,
+    "topic": "2.2 Nhân cách, GDH & Nguyên lí GD",
+    "type": "pair",
+    "front": "Phân biệt 3 quan điểm SAI LẦM về các yếu tố phát triển nhân cách?",
+    "highlight": "Di truyền / MT / GD “vạn năng”",
+    "back": "• Tuyệt đối hóa di truyền (“con vua thì lại làm vua”) → duy tâm sinh học.\n• Tuyệt đối hóa môi trường (“gần mực thì đen”) → máy móc, xem nhẹ chủ thể.\n• Tuyệt đối hóa giáo dục (“GD là vạn năng”) → bỏ qua điều kiện MT và tự giáo dục.",
+    "page": "tr.13"
+  },
+  {
+    "id": "fc-2-27",
+    "chapter": 2,
+    "topic": "2.2 Nhân cách, GDH & Nguyên lí GD",
+    "type": "keyword",
+    "front": "Vì sao câu nói “Hiền dữ phải đâu là tính sẵn / Phần nhiều do giáo dục mà nên” (Bác Hồ) vẫn chưa tuyệt đối hóa GD?",
+    "highlight": "“Phần nhiều” ≠ “Hoàn toàn”",
+    "back": "Vì Bác dùng chữ “PHẦN NHIỀU” (thể hiện vai trò CHỦ ĐẠO của giáo dục), không nói “tất cả/hoàn toàn” (vẫn thừa nhận vai trò của môi trường, tư chất và rèn luyện cá nhân).",
+    "page": "tr.13"
+  },
+  {
+    "id": "fc-2-28",
+    "chapter": 2,
+    "topic": "2.2 Nhân cách, GDH & Nguyên lí GD",
+    "type": "keyword",
+    "front": "Đối tượng nghiên cứu của Giáo dục học là gì?",
+    "highlight": "Hoạt động giáo dục tổng thể",
+    "back": "Nghiên cứu bản chất, quy luật và các thành tố của HOẠT ĐỘNG GIÁO DỤC con người một cách có mục đích, có tổ chức (không chỉ riêng dạy học hay riêng nhà trường).",
+    "page": "tr.13"
+  },
+  {
+    "id": "fc-2-29",
+    "chapter": 2,
+    "topic": "2.2 Nhân cách, GDH & Nguyên lí GD",
+    "type": "keyword",
+    "front": "3 ý nghĩa / chức năng của Mục đích và Mục tiêu giáo dục (GT tr.27)?",
+    "highlight": "Định hướng · Thước đo · Động lực",
+    "back": "(1) Giá trị ĐỊNH HƯỚNG toàn bộ HĐGD (lựa chọn ND, PP, hình thức) · (2) TIÊU CHUẨN, THƯỚC ĐO đánh giá chất lượng GD · (3) Kích thích tính tích cực, tạo ĐỘNG LỰC cho người dạy và người học.",
+    "page": "tr.14"
+  },
+  {
+    "id": "fc-2-30",
+    "chapter": 2,
+    "topic": "2.2 Nhân cách, GDH & Nguyên lí GD",
+    "type": "keyword",
+    "front": "Theo GT tr.28, chất lượng việc làm của Việt Nam hiện nay và mục đích GD trên bình diện cá nhân?",
+    "highlight": "Thấp · Phẩm chất & Năng lực",
+    "back": "• Chất lượng việc làm VN: còn THẤP và không đồng đều giữa các vùng.\n• Bình diện cá nhân: phát triển con người vừa là MỤC TIÊU, vừa là ĐỘNG LỰC (gồm 2 mặt: PHẨM CHẤT và NĂNG LỰC).",
+    "page": "tr.14"
+  },
+  {
+    "id": "fc-3-18",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "number",
+    "front": "Tổng số tiết/năm (số tiết/tuần) cấp TIỂU HỌC theo CT GDPT 2018 (không kể tự chọn)?",
+    "highlight": "L1–2: 875 · L3: 980 · L4–5: 1.050",
+    "back": "• Lớp 1–2: 875 tiết/năm (25 tiết/tuần)\n• Lớp 3: 980 tiết/năm (28 tiết/tuần)\n• Lớp 4–5: 1.050 tiết/năm (30 tiết/tuần).\n(HĐTN bắt buộc: 105 tiết/năm ở cả 5 lớp.)",
+    "page": "tr.17–18"
+  },
+  {
+    "id": "fc-3-19",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "number",
+    "front": "Tổng số tiết/năm (số tiết/tuần) cấp THCS theo CT GDPT 2018 (không kể tự chọn)?",
+    "highlight": "L6–7: 1.015 · L8–9: 1.032",
+    "back": "• Lớp 6–7: 1.015 tiết/năm (29 tiết/tuần)\n• Lớp 8–9: 1.032 tiết/năm (29,5 tiết/tuần — do môn Công nghệ tăng từ 35 lên 52 tiết!).\n(Văn, Toán, KHTN: 140 tiết; NN1, Sử–Địa, HĐTN: 105 tiết.)",
+    "page": "tr.18"
+  },
+  {
+    "id": "fc-3-20",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "number",
+    "front": "5 quan điểm xây dựng CT GDPT 2018 — trọng tâm NQ 88/2014/QH13 là gì?",
+    "highlight": "Truyền thụ KT → PC & NL",
+    "back": "Chuyển nền giáo dục nặng về TRUYỀN THỤ KIẾN THỨC sang nền giáo dục phát triển toàn diện cả về PHẨM CHẤT và NĂNG LỰC (kết hợp dạy chữ, dạy người và định hướng nghề nghiệp).",
+    "page": "tr.17"
+  },
+  {
+    "id": "fc-3-21",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "pair",
+    "front": "Phân biệt: Chương trình GDPT TỔNG THỂ vs Chương trình MÔN HỌC vs Kế hoạch GDPT?",
+    "highlight": "Khung chung · 1 môn · Môn & thời lượng",
+    "back": "• CT tổng thể (TT 14/2017): quan điểm, mục tiêu, YCCĐ cuối mỗi cấp, hệ thống môn học & thời lượng chung toàn quốc.\n• CT môn học: vị trí, YCCĐ, ND cốt lõi của từng môn.\n• Kế hoạch GDPT: phân chia 2 giai đoạn, môn bắt buộc/lựa chọn/tự chọn, 35 tuần/năm.",
+    "page": "tr.17–18"
+  },
+  {
+    "id": "fc-3-22",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "keyword",
+    "front": "Ai chịu trách nhiệm CAO NHẤT trong tổ chức, quản lí chất lượng giáo dục nhà trường phổ thông?",
+    "highlight": "Hiệu trưởng",
+    "back": "HIỆU TRƯỞNG (còn Phó hiệu trưởng chịu trách nhiệm trước Hiệu trưởng về nhiệm vụ được phân công; Hội đồng tư vấn khác do Hiệu trưởng thành lập).",
+    "page": "tr.18"
+  },
+  {
+    "id": "fc-3-23",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "keyword",
+    "front": "Thành phần của Hội đồng kỉ luật nhà trường phổ thông (GT tr.40–41)?",
+    "highlight": "Hiệu trưởng · PHT · GVCN · CMHS",
+    "back": "Do Hiệu trưởng thành lập và làm Chủ tịch; gồm: Phó hiệu trưởng, bí thư Đoàn TN (nếu có), tổng phụ trách Đội (nếu có), GVCN lớp có HS phạm lỗi, một số GV kinh nghiệm và trưởng ban đại diện CMHS trường.",
+    "page": "tr.18"
+  },
+  {
+    "id": "fc-3-24",
+    "chapter": 3,
+    "topic": "3.1 Hệ thống GDQD & CT GDPT 2018",
+    "type": "keyword",
+    "front": "Các tổ chức, đoàn thể gắn với GIÁO VIÊN vs gắn với HỌC SINH trong trường phổ thông?",
+    "highlight": "Công đoàn (GV) · Đoàn/Đội (HS)",
+    "back": "• Gắn liền với giáo viên: CÔNG ĐOÀN.\n• Gắn với học sinh: Đội Thiếu niên Tiền phong HCM (TH/THCS), Đoàn TNCS HCM (THCS/THPT), CLB, đội Cờ đỏ, đội CTXH.",
+    "page": "tr.18"
+  },
+  {
+    "id": "fc-3-25",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "pair",
+    "front": "Tính hai mặt của hoạt động giáo dục (GT tr.43)?",
+    "highlight": "GV chủ đạo · HS chủ thể",
+    "back": "• Nhà giáo dục (GV): đóng vai trò CHỦ ĐẠO (định hướng, tổ chức, hướng dẫn, kiểm tra).\n• Học sinh: vừa là ĐỐI TƯỢNG, vừa là CHỦ THỂ (tích cực, tự giác, chủ động tự giáo dục).",
+    "page": "tr.19"
+  },
+  {
+    "id": "fc-3-26",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "Câu chốt về bản chất hoạt động giáo dục (GT tr.42): nhận thức phải chuyển hóa thành gì?",
+    "highlight": "Tình cảm · Niềm tin · Hành vi",
+    "back": "Không chỉ đánh giá qua hiểu biết/học thuộc chuẩn mực mà phải chuyển hóa thành TÌNH CẢM, NIỀM TIN, kĩ năng, HÀNH VI và năng lực vận dụng thực tiễn.",
+    "page": "tr.19"
+  },
+  {
+    "id": "fc-3-27",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "Vai trò 3 lực lượng giáo dục: Nhà trường – Gia đình – Xã hội?",
+    "highlight": "Chủ đạo · Chủ động phối hợp",
+    "back": "NHÀ TRƯỜNG giữ vai trò CHỦ ĐẠO; GIA ĐÌNH và XÃ HỘI giữ vai trò CHỦ ĐỘNG, tích cực phối hợp đồng bộ theo định hướng chung của nhà trường.",
+    "page": "tr.19"
+  },
+  {
+    "id": "fc-3-28",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "Yêu cầu cốt lõi của nguyên tắc “Tôn trọng nhân cách kết hợp yêu cầu hợp lí” (GT tr.48)?",
+    "highlight": "Càng tôn trọng càng yêu cầu cao",
+    "back": "Tôn trọng tài năng, phẩm giá, KHÔNG xúc phạm thân thể/nhân phẩm, nhưng KHÔNG bỏ qua thói hư tật xấu — đề ra yêu cầu vừa sức, đáp ứng mục tiêu GD.",
+    "page": "tr.20"
+  },
+  {
+    "id": "fc-3-29",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "Khi sử dụng phương pháp Thuyết trình – giảng giải & Đàm thoại, cần đặc biệt lưu ý điều gì?",
+    "highlight": "Ngôn ngữ sinh động · Kết luận cuối",
+    "back": "• Thuyết trình – giảng giải: sử dụng ngôn ngữ nói sinh động, rõ ràng, khúc chiết, kết hợp minh họa thực tế.\n• Đàm thoại: đặt câu hỏi nhiều mức độ; GV là cố vấn/trọng tài; phải có tổng kết, rút ra kết luận cuối cùng.",
+    "page": "tr.21"
+  },
+  {
+    "id": "fc-3-30",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "3 giai đoạn của phương pháp Tổ chức dự án giáo dục (GT tr.62)?",
+    "highlight": "Lập KH → Thực hiện → Đánh giá",
+    "back": "(1) Chọn chủ đề & lập kế hoạch dự án · (2) Thực hiện dự án · (3) Báo cáo, đánh giá & rút kinh nghiệm. (Sản phẩm kết hợp lí thuyết & thực hành.)",
+    "page": "tr.21"
+  },
+  {
+    "id": "fc-3-31",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "Mục tiêu chính của phương pháp Thi đua vs Khen thưởng vs Trách phạt?",
+    "highlight": "Tự khẳng định · Củng cố tốt · Từ bỏ xấu",
+    "back": "• Thi đua: kích thích khuynh hướng tự khẳng định, phát huy tính tích cực.\n• Khen thưởng: khích lệ hành vi tốt (linh hoạt, tránh tự mãn).\n• Trách phạt: khách quan, đúng mức, công bằng; KHÔNG phạt cả tập thể & KHÔNG phạt thường xuyên (gây sức ì tâm lí).",
+    "page": "tr.22"
+  },
+  {
+    "id": "fc-3-32",
+    "chapter": 3,
+    "topic": "3.2 Bản chất, Nguyên tắc & Phương pháp GD",
+    "type": "keyword",
+    "front": "Mâu thuẫn nào tạo ra ĐỘNG LỰC CHỦ YẾU của quá trình dạy học (Lý luận dạy học)?",
+    "highlight": "Nhiệm vụ mới ↔ Trình độ hiện có",
+    "back": "Mâu thuẫn bên trong giữa YÊU CẦU / NHIỆM VỤ học tập mới ngày càng cao với TRÌNH ĐỘ tri thức, kĩ năng hiện có của học sinh (được HS tự giác giải quyết khi vừa sức).",
+    "page": "tr.22"
+  },
+  {
+    "id": "fc-4-13",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Chức năng nào là chức năng ĐẶC TRƯNG NHẤT của người giáo viên chủ nhiệm lớp?",
+    "highlight": "Cố vấn hoạt động tự quản",
+    "back": "GVCN là NGƯỜI CỐ VẤN cho các hoạt động tự quản của tập thể học sinh — dựa vào đội ngũ cán bộ lớp, không làm thay cũng không khoán trắng.",
+    "page": "tr.24"
+  },
+  {
+    "id": "fc-4-14",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Trong vai trò “cầu nối”, GVCN nối chủ yếu giữa hai lực lượng nào trong nhà trường?",
+    "highlight": "Tập thể HS ↔ Ban giám hiệu",
+    "back": "Tập thể học sinh ↔ Ban giám hiệu (và các lực lượng giáo dục khác trong nhà trường), đồng thời đại diện nhà trường truyền đạt chủ trương xuống lớp.",
+    "page": "tr.24"
+  },
+  {
+    "id": "fc-4-15",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Phẩm chất hàng đầu của một người giáo viên chủ nhiệm là gì?",
+    "highlight": "Yêu thương học sinh",
+    "back": "YÊU THƯƠNG HỌC SINH (kết hợp sự công bằng, thấu hiểu, gần gũi và tinh thần trách nhiệm).",
+    "page": "tr.27"
+  },
+  {
+    "id": "fc-4-16",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Kĩ năng nào đặc biệt cần thiết khi GVCN tìm hiểu, nắm vững học sinh (Đề 2 Q47)?",
+    "highlight": "Kĩ năng đồng cảm",
+    "back": "KĨ NĂNG ĐỒNG CẢM (trò chuyện tâm tình, lắng nghe để học sinh tin tưởng mở lòng chia sẻ hoàn cảnh, tâm lí).",
+    "page": "tr.25"
+  },
+  {
+    "id": "fc-4-17",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Điểm khác biệt nhiệm vụ GVCN Tiểu học (TT 28/2020) vs THCS–THPT (TT 32/2020)?",
+    "highlight": "TH: học bạ, ở lại lớp, Đội",
+    "back": "GVCN Tiểu học nhấn mạnh: phối hợp Tổng phụ trách Đội, tổng hợp nhận xét cuối kì I & cuối năm, hướng dẫn bình bầu khen thưởng, lập danh sách HS đề nghị ở lại lớp, hoàn chỉnh học bạ.",
+    "page": "tr.24"
+  },
+  {
+    "id": "fc-4-18",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Để xây dựng kế hoạch chủ nhiệm, GVCN phải CĂN CỨ vào nguồn nào đầu tiên?",
+    "highlight": "Mục tiêu, KHGD của nhà trường",
+    "back": "Mục tiêu, nhiệm vụ, kế hoạch giáo dục năm học của nhà trường (cùng chỉ thị Bộ/Sở GD&ĐT và đặc điểm tình hình thực tế lớp, gia đình, địa phương).",
+    "page": "tr.25"
+  },
+  {
+    "id": "fc-4-19",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "“Tính cụ thể” của kế hoạch chủ nhiệm lớp được thể hiện như thế nào (Đề 2 Q15)?",
+    "highlight": "Hoạt động · Yêu cầu · Thời gian · BP",
+    "back": "Đề cập chi tiết từng hoạt động, yêu cầu cần đạt, thời gian thực hiện, nội dung công việc, biện pháp, người phụ trách và kết quả dự kiến.",
+    "page": "tr.25"
+  },
+  {
+    "id": "fc-4-20",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Cách thức nào KHÔNG phải là cách GVCN tìm hiểu tập thể học sinh (Đề 1A Q23 & Đề 1B Q50)?",
+    "highlight": "KT lấy điểm · Đơn chuyển lớp",
+    "back": "• “Thực hiện bài kiểm tra lấy điểm quá trình” → đánh giá học tập môn học, không phải tìm hiểu tập thể.\n• “Đơn xin chuyển lớp” → văn bản hành chính, không cung cấp dữ liệu tìm hiểu HS (dùng lí lịch cơ bản, sổ liên lạc, học bạ).",
+    "page": "tr.25, tr.27"
+  },
+  {
+    "id": "fc-4-21",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Nội dung quan trọng nhất khi GVCN phối hợp với phụ huynh học sinh (Đề 4 Q28)?",
+    "highlight": "Thống nhất mục tiêu & biện pháp",
+    "back": "Thống nhất MỤC TIÊU, yêu cầu cụ thể, nội dung và BIỆN PHÁP giáo dục học sinh giữa gia đình và nhà trường (tránh mâu thuẫn tạo “lực nhiễu”).",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-22",
+    "chapter": 4,
+    "topic": "4.1 Chức năng, Nhiệm vụ & Kế hoạch CN",
+    "type": "keyword",
+    "front": "Việc GVCN cần TRÁNH khi họp phụ huynh học sinh cuối kì?",
+    "highlight": "Không phê bình công khai từng em",
+    "back": "Tránh đọc công khai điểm kém hay phê bình gay gắt từng HS trước đông đảo phụ huynh (gây tổn thương tâm lí & phản ứng ngược). Trường hợp riêng phải trao đổi riêng.",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-23",
+    "chapter": 4,
+    "topic": "4.2 Tập thể học sinh",
+    "type": "keyword",
+    "front": "“Tập thể” được định nghĩa là một cộng đồng xã hội như thế nào?",
+    "highlight": "Cộng đồng xã hội đặc biệt",
+    "back": "Là một CỘNG ĐỒNG XÃ HỘI ĐẶC BIỆT tập hợp những người có cùng mục đích, hoạt động chung, tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên.",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-24",
+    "chapter": 4,
+    "topic": "4.2 Tập thể học sinh",
+    "type": "keyword",
+    "front": "Đội ngũ nào là lực lượng hỗ trợ đắc lực nhất cho GVCN trong quản lí lớp học?",
+    "highlight": "Ban cán sự lớp",
+    "back": "BAN CÁN SỰ LỚP (Lớp trưởng, các lớp phó học tập/kỉ luật/lao động/văn thể mỹ, tổ trưởng…).",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-25",
+    "chapter": 4,
+    "topic": "4.2 Tập thể học sinh",
+    "type": "keyword",
+    "front": "Nhiệm vụ của Lớp trưởng và Lớp phó học tập (phân biệt với Lớp phó kỉ luật)?",
+    "highlight": "Chung · Học tập · Nội quy",
+    "back": "• Lớp trưởng: phụ trách chung, điều hành bộ máy cán bộ lớp.\n• Lớp phó học tập: theo dõi tình hình học tập, đề xuất HĐ nâng cao chất lượng học.\n• Lớp phó kỉ luật: theo dõi nội quy, nề nếp.",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-26",
+    "chapter": 4,
+    "topic": "4.2 Tập thể học sinh",
+    "type": "keyword",
+    "front": "Tác động lớn nhất khi xây dựng được DƯ LUẬN lành mạnh trong tập thể (Đề 2 Q25)?",
+    "highlight": "Định hướng, điều chỉnh thái độ",
+    "back": "ĐỊNH HƯỚNG, điều chỉnh mạnh mẽ thái độ và hành vi của các thành viên trong tập thể (đặc biệt khi ngăn chặn hành vi sai như quay cóp, bắt nạt).",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-27",
+    "chapter": 4,
+    "topic": "4.2 Tập thể học sinh",
+    "type": "keyword",
+    "front": "Làm sao để xây dựng MÔI TRƯỜNG tâm lí – xã hội lành mạnh trong lớp học (Đề 2 Q4)?",
+    "highlight": "Nhẹ nhàng, gần gũi, ân cần",
+    "back": "GV nhẹ nhàng, gần gũi, chỉ bảo ân cần học sinh, tạo bầu không khí dân chủ, tôn trọng, tin tưởng, phòng chống bạo lực học đường.",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-4-28",
+    "chapter": 4,
+    "topic": "4.2 Tập thể học sinh",
+    "type": "keyword",
+    "front": "GVCN phải quy định rõ chức năng, nhiệm vụ từng vị trí cán bộ lớp để tránh tình trạng gì?",
+    "highlight": "Ôm đồm · Giẫm chân · Né tránh",
+    "back": "Tránh tình trạng ÔM ĐỒM, GIẪM CHÂN nhau hoặc NÉ TRÁNH công việc — giúp từng cán bộ lớp chủ động, có trách nhiệm rõ ràng.",
+    "page": "tr.26"
+  },
+  {
+    "id": "fc-5-17",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "pair",
+    "front": "So sánh HĐTN, HN (2018) vs HĐGD ngoài giờ lên lớp (2006) — giống và khác?",
+    "highlight": "Giống: nhân cách · Khác: như 1 môn",
+    "back": "• Giống: đều nhằm hình thành, phát triển nhân cách toàn diện cho HS.\n• Khác (TT 32/2018): có chương trình riêng, thời lượng chính thức (105 tiết/năm), YCCĐ rõ về PC & NL, đánh giá bắt buộc (trong đề hay diễn đạt “được xem như một môn học”).",
+    "page": "tr.28"
+  },
+  {
+    "id": "fc-5-18",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Tên gọi của HĐTN ở Tiểu học vs THCS–THPT theo CT GDPT 2018?",
+    "highlight": "TH: HĐTN · THCS–THPT: HĐTN, HN",
+    "back": "• Lớp 1–5 (Tiểu học): “Hoạt động trải nghiệm”.\n• Lớp 6–12 (THCS & THPT): “Hoạt động trải nghiệm, hướng nghiệp”.",
+    "page": "tr.28"
+  },
+  {
+    "id": "fc-5-19",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Quy trình 4 khâu của PHƯƠNG THỨC TRẢI NGHIỆM (Đề 4 Q5)?",
+    "highlight": "KN cũ → Tiếp xúc → Thao tác → Suy ngẫm",
+    "back": "Kinh nghiệm sẵn có → Tiếp xúc → Thao tác → Suy ngẫm (xúc cảm, tình cảm) → Kinh nghiệm mới.",
+    "page": "tr.28"
+  },
+  {
+    "id": "fc-5-20",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Nội dung bên trong 4 mạch HĐTN: Bản thân / Xã hội / Tự nhiên / Hướng nghiệp?",
+    "highlight": "3 nhánh/mạch",
+    "back": "• Bản thân: khám phá bản thân · rèn luyện bản thân.\n• Xã hội: chăm sóc gia đình · xây dựng nhà trường · xây dựng cộng đồng.\n• Tự nhiên: tìm hiểu & bảo tồn thiên nhiên.\n• Hướng nghiệp: tìm hiểu nghề · rèn PC/NL nghề · lựa chọn hướng nghề & lập KH học tập.",
+    "page": "tr.29"
+  },
+  {
+    "id": "fc-5-21",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Trọng tâm mục tiêu HĐTN ở 3 cấp: Tiểu học vs THCS vs THPT (TT 32/2018)?",
+    "highlight": "Thói quen · Khoa học · Chọn nghề",
+    "back": "• Tiểu học: thói quen tích cực, chăm chỉ, tự điều chỉnh, bước đầu GQVĐ.\n• THCS: trách nhiệm cá nhân (bản thân/GĐ/CĐ), tổ chức công việc KHOA HỌC, lập KH hướng nghiệp.\n• THPT: thích ứng biến đổi XH, hứng thú & RA QUYẾT ĐỊNH chọn nghề tương lai.",
+    "page": "tr.29"
+  },
+  {
+    "id": "fc-5-22",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Bảng động từ mức “BIẾT” trong Chương trình HĐTN, HN (TT 32/2018)?",
+    "highlight": "Kể · Nêu · Nhận biết · Nhận diện · Có ý thức",
+    "back": "kể được · nêu/nói được · nhận biết được · nhận diện được · tôn trọng · có ý thức · tìm hiểu được · biết cách làm (tìm hỗ trợ).",
+    "page": "tr.35"
+  },
+  {
+    "id": "fc-5-23",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Bảng động từ mức “HIỂU” trong Chương trình HĐTN, HN (TT 32/2018)?",
+    "highlight": "Trình bày · Mô tả · Phân tích · Đánh giá",
+    "back": "trình bày được · mô tả được · giới thiệu được · chỉ ra được · phân tích được · đánh giá được · nhận xét được. (Lưu ý Đề 1B Q10: “phân tích được” thuộc mức Hiểu!)",
+    "page": "tr.35"
+  },
+  {
+    "id": "fc-5-24",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Bảng động từ mức “VẬN DỤNG” trong Chương trình HĐTN, HN (TT 32/2018)?",
+    "highlight": "Khảo sát · Đề xuất · Làm quen được",
+    "back": "xác định được · khảo sát được · vận động được · đề xuất được · thực hiện được · làm quen được · thuyết trình được · lên kế hoạch · rèn luyện được · biết làm · thiết lập/xây dựng/tổ chức được · ứng phó được.",
+    "page": "tr.35"
+  },
+  {
+    "id": "fc-5-25",
+    "chapter": 5,
+    "topic": "5.1 Cấu trúc CT, Tỉ trọng % & Động từ",
+    "type": "keyword",
+    "front": "Trong tiết Sinh hoạt lớp, HĐTN được tổ chức bên cạnh hoạt động nào (Đề 1B Q1)?",
+    "highlight": "Hành chính lớp học",
+    "back": "Tiết Sinh hoạt lớp thường gồm 2 phần: (1) Sơ kết / tổ chức hành chính lớp học + (2) Tổ chức hoạt động trải nghiệm theo chủ đề.",
+    "page": "tr.29"
+  },
+  {
+    "id": "fc-5-26",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "Đặc trưng cơ bản của trò chơi trong HĐTN & các bước tiến hành?",
+    "highlight": "Tự do, tự nguyện · 3 bước",
+    "back": "Đặc trưng: tự do – tự nguyện, giới hạn không gian/thời gian, luật chơi bình đẳng, hấp dẫn. 3 bước: (1) Chuẩn bị (cử quản trò…) → (2) Tổ chức chơi → (3) Tổng kết đánh giá.",
+    "page": "tr.30"
+  },
+  {
+    "id": "fc-5-27",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "4 bước tổ chức Tọa đàm / Hội thảo chuyên đề (khác gì với Diễn đàn)?",
+    "highlight": "Chuyên sâu / khách mời · 4 bước",
+    "back": "(1) Xây dựng KH → (2) Chuẩn bị (thông báo, gửi tài liệu, cử người dẫn khéo léo) → (3) Tiến hành thảo luận nhóm (mời đại biểu, xen kẽ văn nghệ) → (4) Kết thúc, nhận xét định hướng. (Thiên về chia sẻ chuyên sâu; còn Diễn đàn thiên về tranh biện!)",
+    "page": "tr.30"
+  },
+  {
+    "id": "fc-5-28",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "5 bước tổ chức Hoạt động tình nguyện (hình thức Cống hiến)?",
+    "highlight": "Khảo sát → KH → Huy động → Triển khai → KT",
+    "back": "(1) Khảo sát địa bàn (tiền trạm) → (2) Lập kế hoạch → (3) Huy động nguồn lực (CMHS, CBQL, GV, tổ chức XH) → (4) Triển khai thực tế → (5) Kết thúc.",
+    "page": "tr.31"
+  },
+  {
+    "id": "fc-5-29",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "5 bước của phương pháp Tổ chức dự án (hình thức Nghiên cứu)?",
+    "highlight": "Chọn CĐ → KH → Thực hiện → SP → ĐG",
+    "back": "(1) Chọn chủ đề & xác định mục đích → (2) Xây dựng kế hoạch → (3) Thực hiện dự án → (4) Trình bày sản phẩm (poster, PPT, báo cáo…) → (5) Đánh giá dự án.",
+    "page": "tr.31"
+  },
+  {
+    "id": "fc-5-30",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "8 bước / 3 giai đoạn tổ chức Hoạt động NCKH của học sinh?",
+    "highlight": "CB (3) → TH (3) → HT (2)",
+    "back": "• GĐ1 Chuẩn bị (3 bước): chọn đề tài, xây đề cương, lập KH nghiên cứu.\n• GĐ2 Tiến hành nghiên cứu (3 bước): thu thập, xử lí, rút kết quả.\n• GĐ3 Hoàn thành (2 bước): viết báo cáo – nghiệm thu – triển khai ứng dụng (nếu có).",
+    "page": "tr.31"
+  },
+  {
+    "id": "fc-5-31",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "Đánh giá THƯỜNG XUYÊN vs ĐỊNH KÌ trong HĐTN, HN?",
+    "highlight": "Trong tiến trình vs Giữa/cuối kì",
+    "back": "• Thường xuyên: diễn ra trong suốt tiến trình thực hiện chủ đề để phản hồi, hỗ trợ kịp thời.\n• Định kì: tiến hành giữa kì, cuối kì để xác định mức độ hoàn thành nhiệm vụ.",
+    "page": "tr.32"
+  },
+  {
+    "id": "fc-5-32",
+    "chapter": 5,
+    "topic": "5.2 Số bước PP, Thiết kế & Đánh giá",
+    "type": "keyword",
+    "front": "Nội dung cần đánh giá trong tiết Sinh hoạt lớp (Đề 1A Q44)?",
+    "highlight": "Động cơ · Số giờ · Kết quả tập thể",
+    "back": "(1) Động cơ, tinh thần, thái độ, trách nhiệm, tính tích cực · (2) Số giờ/mức độ tham gia · (3) Hiệu quả, kết quả hoạt động chung của tập thể (LOẠI “sự thụ động”).",
     "page": "tr.32"
   }
 ]
