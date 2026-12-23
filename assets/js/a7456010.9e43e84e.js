@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkgdh_quiz_educ2802)?globalThis.webpackChunkgdh_quiz_educ2802:globalThis.webpackChunkgdh_quiz_educ2802=[]).push([[235],{8552(u){u.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);
