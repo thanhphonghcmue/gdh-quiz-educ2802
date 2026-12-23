@@ -6,6 +6,8 @@ Trang web **tĩnh 100%** phục vụ ôn tập và luyện thi trắc nghiệm h
 - **Một đáp án duy nhất:** Tất cả câu hỏi đều theo định dạng trắc nghiệm A, B, C, D (chọn 1 đáp án đúng).
 - **Nguồn câu hỏi nguyên bản:** 100% câu hỏi được trích xuất từ bộ tài liệu và đề thi trong thư mục học phần.
 
+**Chủ sở hữu:** Lâm Thanh Phong · `lamthanhphong.13.10.2006@gmail.com`
+
 ## 5 phân hệ chính
 
 1. **Ôn theo từng chương (`/on-tap`)**: Học Chương 1 → Chương 5, kiểm tra ngay khi chọn đáp án, lọc nhiều mức độ cùng lúc (kèm nút trộn nhanh `TB + Khá + Rất khó`), tìm kiếm từ khóa, xáo trộn và tùy chọn mở lời giải thích Đúng / Sai dưới mỗi câu.

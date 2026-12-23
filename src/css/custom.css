@@ -1896,3 +1896,19 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+.gdh-drive-banner-owner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+  color: var(--gdh-navy-900);
+  margin-bottom: 0.3rem;
+}
+
+.gdh-drive-banner-owner a {
+  color: var(--gdh-navy-700);
+  font-weight: 600;
+  word-break: break-all;
+}

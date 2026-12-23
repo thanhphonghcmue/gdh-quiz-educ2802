@@ -135,7 +135,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Trang web tĩnh ôn thi Giáo dục học (EDUC2802 — 4 tín chỉ). Không thu thập hay lưu trữ dữ liệu người dùng. Xây dựng trên Docusaurus.`,
+        copyright: `Trang web tĩnh ôn thi Giáo dục học (EDUC2802 — 4 tín chỉ). Chủ sở hữu: Lâm Thanh Phong · lamthanhphong.13.10.2006@gmail.com. Không thu thập hay lưu trữ dữ liệu người dùng. Xây dựng trên Docusaurus.`,
       },
     }),
 };

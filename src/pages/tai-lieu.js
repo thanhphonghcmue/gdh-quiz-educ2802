@@ -13,6 +13,7 @@ import {
   BookOpen,
   FileCheck2,
   Database,
+  UserRound,
 } from 'lucide-react';
 import RESOURCES from '../data/resources.json';
 
@@ -141,6 +142,11 @@ export default function TaiLieuNguonPage() {
               Ai có link đều mở xem và tải xuống được, <strong>không thể chỉnh sửa</strong> hay xóa
               tài liệu gốc trên Drive.
             </div>
+            <div style={{ marginTop: 8, paddingTop: 8, borderTop: '1px solid var(--gdh-border)' }}>
+              <div style={{ fontWeight: 700, color: 'var(--gdh-navy-900)' }}>Chủ sở hữu</div>
+              <div>{RESOURCES.ownerName}</div>
+              <div style={{ wordBreak: 'break-all' }}>{RESOURCES.ownerEmail}</div>
+            </div>
           </div>
         </aside>
 
@@ -174,6 +180,10 @@ export default function TaiLieuNguonPage() {
             <div className="gdh-drive-banner-info">
               <div className="gdh-drive-banner-title">
                 <FolderOpen size={20} /> {RESOURCES.rootName}
+              </div>
+              <div className="gdh-drive-banner-owner">
+                <UserRound size={15} /> Chủ sở hữu: <strong>{RESOURCES.ownerName}</strong> ·{' '}
+                <a href={`mailto:${RESOURCES.ownerEmail}`}>{RESOURCES.ownerEmail}</a>
               </div>
               <div className="gdh-drive-banner-sub">{RESOURCES.permissionNote}</div>
             </div>
